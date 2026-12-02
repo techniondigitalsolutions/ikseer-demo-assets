@@ -1,0 +1,4048 @@
+{
+  "schemaVersion": 1,
+  "currency": "SAR",
+  "classification": "Bilingual catalog fixture for the dedicated Salla demo",
+  "categories": [
+    {
+      "key": "skincare",
+      "skuPrefix": "SK",
+      "name": {
+        "ar": "العناية بالبشرة",
+        "en": "Skincare"
+      },
+      "description": {
+        "ar": "روتين يومي للتنظيف والترطيب",
+        "en": "Daily cleansing and hydration"
+      },
+      "imageKey": "categories/skincare.webp"
+    },
+    {
+      "key": "sun-care",
+      "skuPrefix": "SU",
+      "name": {
+        "ar": "العناية من الشمس",
+        "en": "Sun care"
+      },
+      "description": {
+        "ar": "مستحضرات للوجه والجسم",
+        "en": "Face and body sun care"
+      },
+      "imageKey": "categories/sun-care.webp"
+    },
+    {
+      "key": "hair-scalp",
+      "skuPrefix": "HA",
+      "name": {
+        "ar": "العناية بالشعر وفروة الرأس",
+        "en": "Hair and scalp care"
+      },
+      "description": {
+        "ar": "تنظيف الشعر وترطيبه",
+        "en": "Hair cleansing and conditioning"
+      },
+      "imageKey": "categories/hair-scalp.webp"
+    },
+    {
+      "key": "vitamins-supplements",
+      "skuPrefix": "VI",
+      "name": {
+        "ar": "الفيتامينات والمكملات",
+        "en": "Vitamins and supplements"
+      },
+      "description": {
+        "ar": "تصنيفات واضحة حسب المكوّن وشكل العبوة",
+        "en": "Browse by ingredient and pack format"
+      },
+      "imageKey": "categories/vitamins-supplements.webp"
+    },
+    {
+      "key": "oral-care",
+      "skuPrefix": "OR",
+      "name": {
+        "ar": "العناية بالفم والأسنان",
+        "en": "Oral care"
+      },
+      "description": {
+        "ar": "فرش ومعاجين وأدوات للعناية اليومية",
+        "en": "Toothbrushes, pastes and daily care"
+      },
+      "imageKey": "categories/oral-care.webp"
+    },
+    {
+      "key": "mother-baby",
+      "skuPrefix": "BA",
+      "name": {
+        "ar": "العناية بالأم والطفل",
+        "en": "Mother and baby care"
+      },
+      "description": {
+        "ar": "مستلزمات يومية للأسرة",
+        "en": "Everyday care essentials for families"
+      },
+      "imageKey": "categories/mother-baby.webp"
+    },
+    {
+      "key": "first-aid",
+      "skuPrefix": "FA",
+      "name": {
+        "ar": "الإسعافات الأولية",
+        "en": "First aid"
+      },
+      "description": {
+        "ar": "مستلزمات منزلية أساسية",
+        "en": "Basic supplies for the home"
+      },
+      "imageKey": "categories/first-aid.webp"
+    },
+    {
+      "key": "home-wellness",
+      "skuPrefix": "HO",
+      "name": {
+        "ar": "العناية الصحية المنزلية",
+        "en": "Home wellness"
+      },
+      "description": {
+        "ar": "أدوات منظمة للاستخدام المنزلي",
+        "en": "Everyday tools for home use"
+      },
+      "imageKey": "categories/home-wellness.webp"
+    },
+    {
+      "key": "medicines",
+      "skuPrefix": "ME",
+      "name": {
+        "ar": "الأدوية",
+        "en": "Medicines"
+      },
+      "description": {
+        "ar": "أدوية بدون وصفة، وأدوية بوصفة طبية للاستفسار فقط",
+        "en": "Over-the-counter medicines, and prescription medicines by inquiry only"
+      },
+      "imageKey": "categories/medicines.webp"
+    }
+  ],
+  "brands": [
+    {
+      "key": "clearline",
+      "name": {
+        "ar": "كليرلاين",
+        "en": "Clearline Lab"
+      },
+      "accent": "teal",
+      "categories": [
+        "skincare",
+        "sun-care"
+      ]
+    },
+    {
+      "key": "noorday",
+      "name": {
+        "ar": "نورداي",
+        "en": "Noorday Care"
+      },
+      "accent": "blue",
+      "categories": [
+        "sun-care",
+        "mother-baby"
+      ]
+    },
+    {
+      "key": "rootform",
+      "name": {
+        "ar": "روتفورم",
+        "en": "Rootform"
+      },
+      "accent": "sage",
+      "categories": [
+        "hair-scalp"
+      ]
+    },
+    {
+      "key": "tidywell",
+      "name": {
+        "ar": "تايديويل",
+        "en": "Tidywell"
+      },
+      "accent": "amber",
+      "categories": [
+        "vitamins-supplements"
+      ]
+    },
+    {
+      "key": "linora",
+      "name": {
+        "ar": "لينورا",
+        "en": "Linora Everyday"
+      },
+      "accent": "lilac",
+      "categories": [
+        "oral-care",
+        "mother-baby"
+      ]
+    },
+    {
+      "key": "stillmark",
+      "name": {
+        "ar": "ستيل مارك",
+        "en": "Stillmark Home"
+      },
+      "accent": "ink",
+      "categories": [
+        "first-aid",
+        "home-wellness"
+      ]
+    },
+    {
+      "key": "ikseer-pharma",
+      "name": {
+        "ar": "إكسير فارما",
+        "en": "Ikseer Pharma"
+      },
+      "accent": "green",
+      "categories": [
+        "medicines"
+      ]
+    }
+  ],
+  "products": [
+    {
+      "sku": "IK-SK-01",
+      "category": "skincare",
+      "brand": "clearline",
+      "productClass": "cosmetic",
+      "name": {
+        "ar": "غسول جل لطيف",
+        "en": "Gentle gel cleanser"
+      },
+      "regularPriceSar": 55,
+      "status": "sale",
+      "quantity": 12,
+      "media": {
+        "frontKey": "products/IK-SK-01/front.webp",
+        "backKey": "products/IK-SK-01/back.webp",
+        "packaging": "tube",
+        "alt": {
+          "ar": "أنبوب غسول جل لطيف",
+          "en": "Gentle gel cleanser tube"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "150 مل",
+          "en": "150 mL"
+        },
+        "labelFact": {
+          "ar": "جل تنظيف",
+          "en": "Cleansing gel"
+        }
+      },
+      "qaScenarios": [
+        "missing-formula"
+      ]
+    },
+    {
+      "sku": "IK-SK-02",
+      "category": "skincare",
+      "brand": "clearline",
+      "productClass": "cosmetic",
+      "name": {
+        "ar": "سيروم النياسيناميد",
+        "en": "Niacinamide serum"
+      },
+      "subtitle": {
+        "ar": "نياسيناميد 5% | 30 مل",
+        "en": "Niacinamide 5% | 30 mL"
+      },
+      "regularPriceSar": 69,
+      "salePriceSar": 54,
+      "status": "sale",
+      "quantity": 15,
+      "media": {
+        "frontKey": "products/IK-SK-02/front.webp",
+        "backKey": "products/IK-SK-02/back.webp",
+        "packaging": "dropper",
+        "alt": {
+          "ar": "زجاجة بقطّارة سيروم النياسيناميد",
+          "en": "Niacinamide serum dropper bottle"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "30 مل",
+          "en": "30 mL"
+        },
+        "labelFact": {
+          "ar": "نياسيناميد 5%",
+          "en": "Niacinamide 5%"
+        }
+      },
+      "qaScenarios": [
+        "discount-countdown",
+        "mixed-script-formula"
+      ]
+    },
+    {
+      "sku": "IK-SK-03",
+      "category": "skincare",
+      "brand": "clearline",
+      "productClass": "cosmetic",
+      "name": {
+        "ar": "كريم السيراميد المرطب",
+        "en": "Ceramide face cream"
+      },
+      "subtitle": {
+        "ar": "سيراميد | 50 مل",
+        "en": "Ceramides | 50 mL"
+      },
+      "regularPriceSar": 79,
+      "status": "sale",
+      "quantity": 10,
+      "media": {
+        "frontKey": "products/IK-SK-03/front.webp",
+        "backKey": "products/IK-SK-03/back.webp",
+        "packaging": "jar",
+        "alt": {
+          "ar": "عبوة بغطاء كريم السيراميد المرطب",
+          "en": "Ceramide face cream jar"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "50 مل",
+          "en": "50 mL"
+        },
+        "labelFact": {
+          "ar": "سيراميد",
+          "en": "Ceramides"
+        }
+      },
+      "variants": {
+        "option": {
+          "ar": "الحجم",
+          "en": "Size"
+        },
+        "values": [
+          {
+            "sku": "IK-SK-03-01",
+            "label": {
+              "ar": "50 مل",
+              "en": "50 mL"
+            },
+            "priceSar": 79,
+            "quantity": 10
+          },
+          {
+            "sku": "IK-SK-03-02",
+            "label": {
+              "ar": "100 مل",
+              "en": "100 mL"
+            },
+            "priceSar": 119,
+            "quantity": 0
+          }
+        ]
+      },
+      "qaScenarios": [
+        "variant-price",
+        "variant-out-of-stock"
+      ]
+    },
+    {
+      "sku": "IK-SK-04",
+      "category": "skincare",
+      "brand": "clearline",
+      "productClass": "cosmetic",
+      "name": {
+        "ar": "غسول كريمي للوجه",
+        "en": "Cream facial cleanser"
+      },
+      "subtitle": {
+        "ar": "غسول كريمي | 120 مل",
+        "en": "Cream cleanser | 120 mL"
+      },
+      "regularPriceSar": 53,
+      "status": "sale",
+      "quantity": 21,
+      "media": {
+        "frontKey": "products/IK-SK-04/front.webp",
+        "backKey": "products/IK-SK-04/back.webp",
+        "packaging": "tube",
+        "alt": {
+          "ar": "أنبوب غسول كريمي للوجه",
+          "en": "Cream facial cleanser tube"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "120 مل",
+          "en": "120 mL"
+        },
+        "labelFact": {
+          "ar": "غسول كريمي",
+          "en": "Cream cleanser"
+        }
+      }
+    },
+    {
+      "sku": "IK-SK-05",
+      "category": "skincare",
+      "brand": "clearline",
+      "productClass": "cosmetic",
+      "name": {
+        "ar": "مرطب خفيف للوجه بخلاصة الشوفان للبشرة العادية والحساسة",
+        "en": "Lightweight oat face moisturizer for normal and sensitive skin"
+      },
+      "subtitle": {
+        "ar": "شوفان | 75 مل",
+        "en": "Oat extract | 75 mL"
+      },
+      "regularPriceSar": 64,
+      "status": "sale",
+      "quantity": 24,
+      "media": {
+        "frontKey": "products/IK-SK-05/front.webp",
+        "backKey": "products/IK-SK-05/back.webp",
+        "packaging": "tube",
+        "alt": {
+          "ar": "أنبوب مرطب خفيف للوجه بخلاصة الشوفان للبشرة العادية والحساسة",
+          "en": "Lightweight oat face moisturizer for normal and sensitive skin tube"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "75 مل",
+          "en": "75 mL"
+        },
+        "labelFact": {
+          "ar": "شوفان",
+          "en": "Oat extract"
+        }
+      },
+      "qaScenarios": [
+        "long-bilingual-title"
+      ]
+    },
+    {
+      "sku": "IK-SK-06",
+      "category": "skincare",
+      "brand": "clearline",
+      "productClass": "cosmetic",
+      "name": {
+        "ar": "جل مرطب بحمض الهيالورونيك",
+        "en": "Hyaluronic acid gel moisturizer"
+      },
+      "subtitle": {
+        "ar": "حمض الهيالورونيك | 50 مل",
+        "en": "Hyaluronic acid | 50 mL"
+      },
+      "regularPriceSar": 72,
+      "status": "sale",
+      "quantity": 27,
+      "media": {
+        "frontKey": "products/IK-SK-06/front.webp",
+        "backKey": "products/IK-SK-06/back.webp",
+        "packaging": "jar",
+        "alt": {
+          "ar": "عبوة بغطاء جل مرطب بحمض الهيالورونيك",
+          "en": "Hyaluronic acid gel moisturizer jar"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "50 مل",
+          "en": "50 mL"
+        },
+        "labelFact": {
+          "ar": "حمض الهيالورونيك",
+          "en": "Hyaluronic acid"
+        }
+      }
+    },
+    {
+      "sku": "IK-SK-07",
+      "category": "skincare",
+      "brand": "clearline",
+      "productClass": "cosmetic",
+      "name": {
+        "ar": "ماء ميسيلار لإزالة المكياج",
+        "en": "Micellar cleansing water"
+      },
+      "subtitle": {
+        "ar": "ماء ميسيلار | 200 مل",
+        "en": "Micellar water | 200 mL"
+      },
+      "regularPriceSar": 42,
+      "salePriceSar": 35,
+      "status": "sale",
+      "quantity": 30,
+      "media": {
+        "frontKey": "products/IK-SK-07/front.webp",
+        "backKey": "products/IK-SK-07/back.webp",
+        "packaging": "bottle",
+        "alt": {
+          "ar": "زجاجة ماء ميسيلار لإزالة المكياج",
+          "en": "Micellar cleansing water bottle"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "200 مل",
+          "en": "200 mL"
+        },
+        "labelFact": {
+          "ar": "ماء ميسيلار",
+          "en": "Micellar water"
+        }
+      }
+    },
+    {
+      "sku": "IK-SK-08",
+      "category": "skincare",
+      "brand": "clearline",
+      "productClass": "cosmetic",
+      "name": {
+        "ar": "بلسم تنظيف الوجه",
+        "en": "Facial cleansing balm"
+      },
+      "subtitle": {
+        "ar": "بلسم تنظيف | 60 غ",
+        "en": "Cleansing balm | 60 g"
+      },
+      "regularPriceSar": 59,
+      "status": "out",
+      "quantity": 0,
+      "media": {
+        "frontKey": "products/IK-SK-08/front.webp",
+        "backKey": "products/IK-SK-08/back.webp",
+        "packaging": "jar",
+        "alt": {
+          "ar": "عبوة بغطاء بلسم تنظيف الوجه",
+          "en": "Facial cleansing balm jar"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "60 غ",
+          "en": "60 g"
+        },
+        "labelFact": {
+          "ar": "بلسم تنظيف",
+          "en": "Cleansing balm"
+        }
+      }
+    },
+    {
+      "sku": "IK-SK-09",
+      "category": "skincare",
+      "brand": "clearline",
+      "productClass": "cosmetic",
+      "name": {
+        "ar": "لوشن وجه خالٍ من العطر",
+        "en": "Fragrance-free facial lotion"
+      },
+      "subtitle": {
+        "ar": "لوشن خالٍ من العطر | 100 مل",
+        "en": "Fragrance-free lotion | 100 mL"
+      },
+      "regularPriceSar": 68,
+      "status": "sale",
+      "quantity": 36,
+      "media": {
+        "frontKey": "products/IK-SK-09/front.webp",
+        "backKey": "products/IK-SK-09/back.webp",
+        "packaging": "bottle",
+        "alt": {
+          "ar": "زجاجة لوشن وجه خالٍ من العطر",
+          "en": "Fragrance-free facial lotion bottle"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "100 مل",
+          "en": "100 mL"
+        },
+        "labelFact": {
+          "ar": "لوشن خالٍ من العطر",
+          "en": "Fragrance-free lotion"
+        }
+      }
+    },
+    {
+      "sku": "IK-SK-10",
+      "category": "skincare",
+      "brand": "clearline",
+      "productClass": "cosmetic",
+      "name": {
+        "ar": "مرطب جل بخلاصة الصبار",
+        "en": "Aloe gel moisturizer"
+      },
+      "subtitle": {
+        "ar": "خلاصة الصبار | 80 مل",
+        "en": "Aloe extract | 80 mL"
+      },
+      "regularPriceSar": 48,
+      "status": "sale",
+      "quantity": 39,
+      "media": {
+        "frontKey": "products/IK-SK-10/front.webp",
+        "backKey": "products/IK-SK-10/back.webp",
+        "packaging": "tube",
+        "alt": {
+          "ar": "أنبوب مرطب جل بخلاصة الصبار",
+          "en": "Aloe gel moisturizer tube"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "80 مل",
+          "en": "80 mL"
+        },
+        "labelFact": {
+          "ar": "خلاصة الصبار",
+          "en": "Aloe extract"
+        }
+      }
+    },
+    {
+      "sku": "IK-SU-01",
+      "category": "sun-care",
+      "brand": "clearline",
+      "productClass": "cosmetic",
+      "name": {
+        "ar": "واقي شمس للوجه",
+        "en": "Face sunscreen"
+      },
+      "subtitle": {
+        "ar": "SPF 50 | 50 مل",
+        "en": "SPF 50 | 50 mL"
+      },
+      "regularPriceSar": 89,
+      "salePriceSar": 72,
+      "status": "sale",
+      "quantity": 12,
+      "media": {
+        "frontKey": "products/IK-SU-01/front.webp",
+        "backKey": "products/IK-SU-01/back.webp",
+        "packaging": "tube",
+        "alt": {
+          "ar": "أنبوب واقي شمس للوجه",
+          "en": "Face sunscreen tube"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "50 مل",
+          "en": "50 mL"
+        },
+        "labelFact": {
+          "ar": "SPF 50",
+          "en": "SPF 50"
+        }
+      }
+    },
+    {
+      "sku": "IK-SU-02",
+      "category": "sun-care",
+      "brand": "noorday",
+      "productClass": "cosmetic",
+      "name": {
+        "ar": "لوشن واقٍ من الشمس للجسم",
+        "en": "Body sunscreen lotion"
+      },
+      "subtitle": {
+        "ar": "SPF 30 | 150 مل",
+        "en": "SPF 30 | 150 mL"
+      },
+      "regularPriceSar": 74,
+      "status": "sale",
+      "quantity": 15,
+      "media": {
+        "frontKey": "products/IK-SU-02/front.webp",
+        "backKey": "products/IK-SU-02/back.webp",
+        "packaging": "tube",
+        "alt": {
+          "ar": "أنبوب لوشن واقٍ من الشمس للجسم",
+          "en": "Body sunscreen lotion tube"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "150 مل",
+          "en": "150 mL"
+        },
+        "labelFact": {
+          "ar": "SPF 30",
+          "en": "SPF 30"
+        }
+      }
+    },
+    {
+      "sku": "IK-SU-03",
+      "category": "sun-care",
+      "brand": "clearline",
+      "productClass": "cosmetic",
+      "name": {
+        "ar": "واقي شمس ملوّن للوجه",
+        "en": "Tinted face sunscreen"
+      },
+      "subtitle": {
+        "ar": "SPF 50 | 40 مل",
+        "en": "SPF 50 | 40 mL"
+      },
+      "regularPriceSar": 96,
+      "status": "sale",
+      "quantity": 20,
+      "media": {
+        "frontKey": "products/IK-SU-03/front.webp",
+        "backKey": "products/IK-SU-03/back.webp",
+        "packaging": "tube",
+        "alt": {
+          "ar": "أنبوب واقي شمس ملوّن للوجه",
+          "en": "Tinted face sunscreen tube"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "40 مل",
+          "en": "40 mL"
+        },
+        "labelFact": {
+          "ar": "SPF 50",
+          "en": "SPF 50"
+        }
+      },
+      "variants": {
+        "option": {
+          "ar": "الدرجة",
+          "en": "Shade"
+        },
+        "values": [
+          {
+            "sku": "IK-SU-03-01",
+            "label": {
+              "ar": "فاتح",
+              "en": "Light"
+            },
+            "priceSar": 96,
+            "quantity": 0,
+            "imageKey": "products/IK-SU-03/variant-1.webp"
+          },
+          {
+            "sku": "IK-SU-03-02",
+            "label": {
+              "ar": "متوسط",
+              "en": "Medium"
+            },
+            "priceSar": 96,
+            "quantity": 12,
+            "imageKey": "products/IK-SU-03/variant-2.webp"
+          },
+          {
+            "sku": "IK-SU-03-03",
+            "label": {
+              "ar": "داكن",
+              "en": "Deep"
+            },
+            "priceSar": 96,
+            "quantity": 8,
+            "imageKey": "products/IK-SU-03/variant-3.webp"
+          }
+        ]
+      },
+      "qaScenarios": [
+        "first-listed-variant-out",
+        "variant-images"
+      ]
+    },
+    {
+      "sku": "IK-SU-04",
+      "category": "sun-care",
+      "brand": "noorday",
+      "productClass": "cosmetic",
+      "name": {
+        "ar": "واقي شمس على شكل عصا",
+        "en": "Sunscreen stick"
+      },
+      "subtitle": {
+        "ar": "SPF 50 | 18 غ",
+        "en": "SPF 50 | 18 g"
+      },
+      "regularPriceSar": 58,
+      "status": "out",
+      "quantity": 0,
+      "media": {
+        "frontKey": "products/IK-SU-04/front.webp",
+        "backKey": "products/IK-SU-04/back.webp",
+        "packaging": "stick",
+        "alt": {
+          "ar": "عبوة عصا واقي شمس على شكل عصا",
+          "en": "Sunscreen stick stick"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "18 غ",
+          "en": "18 g"
+        },
+        "labelFact": {
+          "ar": "SPF 50",
+          "en": "SPF 50"
+        }
+      }
+    },
+    {
+      "sku": "IK-SU-05",
+      "category": "sun-care",
+      "brand": "clearline",
+      "productClass": "cosmetic",
+      "name": {
+        "ar": "بلسم شفاه واقٍ من الشمس",
+        "en": "Sun care lip balm"
+      },
+      "subtitle": {
+        "ar": "SPF 30 | 4.5 غ",
+        "en": "SPF 30 | 4.5 g"
+      },
+      "regularPriceSar": 25,
+      "status": "sale",
+      "quantity": 24,
+      "media": {
+        "frontKey": "products/IK-SU-05/front.webp",
+        "backKey": "products/IK-SU-05/back.webp",
+        "packaging": "stick",
+        "alt": {
+          "ar": "عبوة عصا بلسم شفاه واقٍ من الشمس",
+          "en": "Sun care lip balm stick"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "4.5 غ",
+          "en": "4.5 g"
+        },
+        "labelFact": {
+          "ar": "SPF 30",
+          "en": "SPF 30"
+        }
+      }
+    },
+    {
+      "sku": "IK-SU-06",
+      "category": "sun-care",
+      "brand": "noorday",
+      "productClass": "cosmetic",
+      "name": {
+        "ar": "سائل واقٍ من الشمس",
+        "en": "Sunscreen fluid"
+      },
+      "subtitle": {
+        "ar": "SPF 50 | 50 مل",
+        "en": "SPF 50 | 50 mL"
+      },
+      "regularPriceSar": 92,
+      "status": "sale",
+      "quantity": 27,
+      "media": {
+        "frontKey": "products/IK-SU-06/front.webp",
+        "backKey": "products/IK-SU-06/back.webp",
+        "packaging": "bottle",
+        "alt": {
+          "ar": "زجاجة سائل واقٍ من الشمس",
+          "en": "Sunscreen fluid bottle"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "50 مل",
+          "en": "50 mL"
+        },
+        "labelFact": {
+          "ar": "SPF 50",
+          "en": "SPF 50"
+        }
+      }
+    },
+    {
+      "sku": "IK-SU-07",
+      "category": "sun-care",
+      "brand": "clearline",
+      "productClass": "cosmetic",
+      "name": {
+        "ar": "لوشن بعد التعرض للشمس",
+        "en": "After-sun lotion"
+      },
+      "subtitle": {
+        "ar": "خلاصة الصبار | 120 مل",
+        "en": "Aloe extract | 120 mL"
+      },
+      "regularPriceSar": 49,
+      "status": "sale",
+      "quantity": 30,
+      "media": {
+        "frontKey": "products/IK-SU-07/front.webp",
+        "backKey": "products/IK-SU-07/back.webp",
+        "packaging": "tube",
+        "alt": {
+          "ar": "أنبوب لوشن بعد التعرض للشمس",
+          "en": "After-sun lotion tube"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "120 مل",
+          "en": "120 mL"
+        },
+        "labelFact": {
+          "ar": "خلاصة الصبار",
+          "en": "Aloe extract"
+        }
+      }
+    },
+    {
+      "sku": "IK-SU-08",
+      "category": "sun-care",
+      "brand": "noorday",
+      "productClass": "cosmetic",
+      "name": {
+        "ar": "كريم واقٍ من الشمس للأطفال",
+        "en": "Kids’ sunscreen cream"
+      },
+      "subtitle": {
+        "ar": "SPF 50 | 75 مل",
+        "en": "SPF 50 | 75 mL"
+      },
+      "regularPriceSar": 84,
+      "status": "sale",
+      "quantity": 33,
+      "media": {
+        "frontKey": "products/IK-SU-08/front.webp",
+        "backKey": "products/IK-SU-08/back.webp",
+        "packaging": "tube",
+        "alt": {
+          "ar": "أنبوب كريم واقٍ من الشمس للأطفال",
+          "en": "Kids’ sunscreen cream tube"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "75 مل",
+          "en": "75 mL"
+        },
+        "labelFact": {
+          "ar": "SPF 50",
+          "en": "SPF 50"
+        }
+      },
+      "qaScenarios": [
+        "portrait-gallery",
+        "square-and-wide-detail"
+      ]
+    },
+    {
+      "sku": "IK-SU-09",
+      "category": "sun-care",
+      "brand": "clearline",
+      "productClass": "cosmetic",
+      "name": {
+        "ar": "عبوة سفر لواقي الشمس",
+        "en": "Travel-size sunscreen"
+      },
+      "subtitle": {
+        "ar": "SPF 50 | 25 مل",
+        "en": "SPF 50 | 25 mL"
+      },
+      "regularPriceSar": 36,
+      "salePriceSar": 29,
+      "status": "sale",
+      "quantity": 36,
+      "media": {
+        "frontKey": "products/IK-SU-09/front.webp",
+        "backKey": "products/IK-SU-09/back.webp",
+        "packaging": "tube",
+        "alt": {
+          "ar": "أنبوب عبوة سفر لواقي الشمس",
+          "en": "Travel-size sunscreen tube"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "25 مل",
+          "en": "25 mL"
+        },
+        "labelFact": {
+          "ar": "SPF 50",
+          "en": "SPF 50"
+        }
+      }
+    },
+    {
+      "sku": "IK-SU-10",
+      "category": "sun-care",
+      "brand": "noorday",
+      "productClass": "cosmetic",
+      "name": {
+        "ar": "واقي شمس معدني للوجه",
+        "en": "Mineral face sunscreen"
+      },
+      "subtitle": {
+        "ar": "SPF 30 | 50 مل",
+        "en": "SPF 30 | 50 mL"
+      },
+      "regularPriceSar": 83,
+      "status": "sale",
+      "quantity": 39,
+      "media": {
+        "frontKey": "products/IK-SU-10/front.webp",
+        "backKey": "products/IK-SU-10/back.webp",
+        "packaging": "tube",
+        "alt": {
+          "ar": "أنبوب واقي شمس معدني للوجه",
+          "en": "Mineral face sunscreen tube"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "50 مل",
+          "en": "50 mL"
+        },
+        "labelFact": {
+          "ar": "SPF 30",
+          "en": "SPF 30"
+        }
+      }
+    },
+    {
+      "sku": "IK-HA-01",
+      "category": "hair-scalp",
+      "brand": "rootform",
+      "productClass": "personal-care",
+      "name": {
+        "ar": "شامبو لطيف لفروة الرأس",
+        "en": "Gentle scalp shampoo"
+      },
+      "subtitle": {
+        "ar": "شامبو | 250 مل",
+        "en": "Shampoo | 250 mL"
+      },
+      "regularPriceSar": 49,
+      "status": "sale",
+      "quantity": 12,
+      "media": {
+        "frontKey": "products/IK-HA-01/front.webp",
+        "backKey": "products/IK-HA-01/back.webp",
+        "packaging": "bottle",
+        "alt": {
+          "ar": "زجاجة شامبو لطيف لفروة الرأس",
+          "en": "Gentle scalp shampoo bottle"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "250 مل",
+          "en": "250 mL"
+        },
+        "labelFact": {
+          "ar": "شامبو",
+          "en": "Shampoo"
+        }
+      }
+    },
+    {
+      "sku": "IK-HA-02",
+      "category": "hair-scalp",
+      "brand": "rootform",
+      "productClass": "personal-care",
+      "name": {
+        "ar": "بلسم شعر خفيف",
+        "en": "Lightweight conditioner"
+      },
+      "subtitle": {
+        "ar": "بلسم | 200 مل",
+        "en": "Conditioner | 200 mL"
+      },
+      "regularPriceSar": 47,
+      "status": "sale",
+      "quantity": 15,
+      "media": {
+        "frontKey": "products/IK-HA-02/front.webp",
+        "backKey": "products/IK-HA-02/back.webp",
+        "packaging": "tube",
+        "alt": {
+          "ar": "أنبوب بلسم شعر خفيف",
+          "en": "Lightweight conditioner tube"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "200 مل",
+          "en": "200 mL"
+        },
+        "labelFact": {
+          "ar": "بلسم",
+          "en": "Conditioner"
+        }
+      }
+    },
+    {
+      "sku": "IK-HA-03",
+      "category": "hair-scalp",
+      "brand": "rootform",
+      "productClass": "personal-care",
+      "name": {
+        "ar": "ماسك ترطيب الشعر",
+        "en": "Hydrating hair mask"
+      },
+      "subtitle": {
+        "ar": "ماسك | 180 مل",
+        "en": "Hair mask | 180 mL"
+      },
+      "regularPriceSar": 66,
+      "status": "sale",
+      "quantity": 20,
+      "media": {
+        "frontKey": "products/IK-HA-03/front.webp",
+        "backKey": "products/IK-HA-03/back.webp",
+        "packaging": "jar",
+        "alt": {
+          "ar": "عبوة بغطاء ماسك ترطيب الشعر",
+          "en": "Hydrating hair mask jar"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "180 مل",
+          "en": "180 mL"
+        },
+        "labelFact": {
+          "ar": "ماسك",
+          "en": "Hair mask"
+        }
+      },
+      "variants": {
+        "option": {
+          "ar": "الحجم",
+          "en": "Size"
+        },
+        "values": [
+          {
+            "sku": "IK-HA-03-01",
+            "label": {
+              "ar": "180 مل",
+              "en": "180 mL"
+            },
+            "priceSar": 66,
+            "quantity": 11
+          },
+          {
+            "sku": "IK-HA-03-02",
+            "label": {
+              "ar": "300 مل",
+              "en": "300 mL"
+            },
+            "priceSar": 94,
+            "quantity": 9
+          }
+        ]
+      }
+    },
+    {
+      "sku": "IK-HA-04",
+      "category": "hair-scalp",
+      "brand": "rootform",
+      "productClass": "personal-care",
+      "name": {
+        "ar": "سيروم شعر بزيت الأرجان",
+        "en": "Argan hair serum"
+      },
+      "subtitle": {
+        "ar": "زيت الأرجان | 45 مل",
+        "en": "Argan oil | 45 mL"
+      },
+      "regularPriceSar": 59,
+      "salePriceSar": 47,
+      "status": "sale",
+      "quantity": 21,
+      "media": {
+        "frontKey": "products/IK-HA-04/front.webp",
+        "backKey": "products/IK-HA-04/back.webp",
+        "packaging": "dropper",
+        "alt": {
+          "ar": "زجاجة بقطّارة سيروم شعر بزيت الأرجان",
+          "en": "Argan hair serum dropper bottle"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "45 مل",
+          "en": "45 mL"
+        },
+        "labelFact": {
+          "ar": "زيت الأرجان",
+          "en": "Argan oil"
+        }
+      }
+    },
+    {
+      "sku": "IK-HA-05",
+      "category": "hair-scalp",
+      "brand": "rootform",
+      "productClass": "personal-care",
+      "name": {
+        "ar": "شامبو للشعر المجعد",
+        "en": "Shampoo for curly hair"
+      },
+      "subtitle": {
+        "ar": "شامبو | 300 مل",
+        "en": "Shampoo | 300 mL"
+      },
+      "regularPriceSar": 52,
+      "status": "sale",
+      "quantity": 24,
+      "media": {
+        "frontKey": "products/IK-HA-05/front.webp",
+        "backKey": "products/IK-HA-05/back.webp",
+        "packaging": "bottle",
+        "alt": {
+          "ar": "زجاجة شامبو للشعر المجعد",
+          "en": "Shampoo for curly hair bottle"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "300 مل",
+          "en": "300 mL"
+        },
+        "labelFact": {
+          "ar": "شامبو",
+          "en": "Shampoo"
+        }
+      }
+    },
+    {
+      "sku": "IK-HA-06",
+      "category": "hair-scalp",
+      "brand": "rootform",
+      "productClass": "personal-care",
+      "name": {
+        "ar": "رذاذ لفك تشابك الشعر",
+        "en": "Detangling hair mist"
+      },
+      "subtitle": {
+        "ar": "رذاذ | 125 مل",
+        "en": "Hair mist | 125 mL"
+      },
+      "regularPriceSar": 40,
+      "status": "sale",
+      "quantity": 27,
+      "media": {
+        "frontKey": "products/IK-HA-06/front.webp",
+        "backKey": "products/IK-HA-06/back.webp",
+        "packaging": "spray",
+        "alt": {
+          "ar": "عبوة بخاخ رذاذ لفك تشابك الشعر",
+          "en": "Detangling hair mist spray bottle"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "125 مل",
+          "en": "125 mL"
+        },
+        "labelFact": {
+          "ar": "رذاذ",
+          "en": "Hair mist"
+        }
+      }
+    },
+    {
+      "sku": "IK-HA-07",
+      "category": "hair-scalp",
+      "brand": "rootform",
+      "productClass": "personal-care",
+      "name": {
+        "ar": "كريم شعر يترك دون شطف",
+        "en": "Leave-in hair cream"
+      },
+      "subtitle": {
+        "ar": "كريم يترك دون شطف | 100 مل",
+        "en": "Leave-in cream | 100 mL"
+      },
+      "regularPriceSar": 45,
+      "status": "sale",
+      "quantity": 30,
+      "media": {
+        "frontKey": "products/IK-HA-07/front.webp",
+        "backKey": "products/IK-HA-07/back.webp",
+        "packaging": "tube",
+        "alt": {
+          "ar": "أنبوب كريم شعر يترك دون شطف",
+          "en": "Leave-in hair cream tube"
+        }
+      },
+      "facts": {},
+      "qaScenarios": [
+        "missing-optional-facts"
+      ]
+    },
+    {
+      "sku": "IK-HA-08",
+      "category": "hair-scalp",
+      "brand": "rootform",
+      "productClass": "personal-care",
+      "name": {
+        "ar": "شامبو خالٍ من العطر",
+        "en": "Fragrance-free shampoo"
+      },
+      "subtitle": {
+        "ar": "خالٍ من العطر | 200 مل",
+        "en": "Fragrance-free | 200 mL"
+      },
+      "regularPriceSar": 46,
+      "status": "sale",
+      "quantity": 33,
+      "media": {
+        "frontKey": "products/IK-HA-08/front.webp",
+        "backKey": "products/IK-HA-08/back.webp",
+        "packaging": "bottle",
+        "alt": {
+          "ar": "زجاجة شامبو خالٍ من العطر",
+          "en": "Fragrance-free shampoo bottle"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "200 مل",
+          "en": "200 mL"
+        },
+        "labelFact": {
+          "ar": "خالٍ من العطر",
+          "en": "Fragrance-free"
+        }
+      }
+    },
+    {
+      "sku": "IK-HA-09",
+      "category": "hair-scalp",
+      "brand": "rootform",
+      "productClass": "personal-care",
+      "name": {
+        "ar": "سيروم مرطب لفروة الرأس",
+        "en": "Scalp moisturizing serum"
+      },
+      "subtitle": {
+        "ar": "سيروم | 30 مل",
+        "en": "Scalp serum | 30 mL"
+      },
+      "regularPriceSar": 61,
+      "status": "out",
+      "quantity": 0,
+      "media": {
+        "frontKey": "products/IK-HA-09/front.webp",
+        "backKey": "products/IK-HA-09/back.webp",
+        "packaging": "dropper",
+        "alt": {
+          "ar": "زجاجة بقطّارة سيروم مرطب لفروة الرأس",
+          "en": "Scalp moisturizing serum dropper bottle"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "30 مل",
+          "en": "30 mL"
+        },
+        "labelFact": {
+          "ar": "سيروم",
+          "en": "Scalp serum"
+        }
+      }
+    },
+    {
+      "sku": "IK-HA-10",
+      "category": "hair-scalp",
+      "brand": "rootform",
+      "productClass": "personal-care",
+      "name": {
+        "ar": "فرشاة سيليكون لفروة الرأس",
+        "en": "Silicone scalp brush"
+      },
+      "subtitle": {
+        "ar": "سيليكون | قطعة واحدة",
+        "en": "Silicone | 1 brush"
+      },
+      "regularPriceSar": 28,
+      "status": "sale",
+      "quantity": 39,
+      "media": {
+        "frontKey": "products/IK-HA-10/front.webp",
+        "backKey": "products/IK-HA-10/back.webp",
+        "packaging": "box",
+        "alt": {
+          "ar": "علبة فرشاة سيليكون لفروة الرأس",
+          "en": "Silicone scalp brush carton"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "قطعة واحدة",
+          "en": "1 brush"
+        },
+        "labelFact": {
+          "ar": "سيليكون",
+          "en": "Silicone"
+        }
+      }
+    },
+    {
+      "sku": "IK-VI-01",
+      "category": "vitamins-supplements",
+      "brand": "tidywell",
+      "productClass": "supplement",
+      "name": {
+        "ar": "فيتامين D3",
+        "en": "Vitamin D3"
+      },
+      "subtitle": {
+        "ar": "فيتامين D3 بتركيز 1000 IU | 60 كبسولة هلامية",
+        "en": "Vitamin D3 1000 IU | 60 softgels"
+      },
+      "regularPriceSar": 59,
+      "status": "sale",
+      "quantity": 18,
+      "media": {
+        "frontKey": "products/IK-VI-01/front.webp",
+        "backKey": "products/IK-VI-01/back.webp",
+        "packaging": "bottle",
+        "alt": {
+          "ar": "زجاجة فيتامين D3",
+          "en": "Vitamin D3 bottle"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "60 كبسولة هلامية",
+          "en": "60 softgels"
+        },
+        "labelFact": {
+          "ar": "فيتامين D3 بتركيز 1000 IU",
+          "en": "Vitamin D3 1000 IU"
+        }
+      },
+      "variants": {
+        "option": {
+          "ar": "حجم العبوة",
+          "en": "Pack size"
+        },
+        "values": [
+          {
+            "sku": "IK-VI-01-01",
+            "label": {
+              "ar": "60 كبسولة هلامية",
+              "en": "60 softgels"
+            },
+            "priceSar": 59,
+            "quantity": 12
+          },
+          {
+            "sku": "IK-VI-01-02",
+            "label": {
+              "ar": "120 كبسولة هلامية",
+              "en": "120 softgels"
+            },
+            "priceSar": 98,
+            "quantity": 6
+          }
+        ]
+      },
+      "qaScenarios": [
+        "mixed-script-formula",
+        "variant-price"
+      ]
+    },
+    {
+      "sku": "IK-VI-02",
+      "category": "vitamins-supplements",
+      "brand": "tidywell",
+      "productClass": "supplement",
+      "name": {
+        "ar": "فيتامين C",
+        "en": "Vitamin C"
+      },
+      "subtitle": {
+        "ar": "فيتامين C بتركيز 250 ملغ | 60 قرصًا",
+        "en": "Vitamin C 250 mg | 60 tablets"
+      },
+      "regularPriceSar": 49,
+      "salePriceSar": 39,
+      "status": "sale",
+      "quantity": 15,
+      "media": {
+        "frontKey": "products/IK-VI-02/front.webp",
+        "backKey": "products/IK-VI-02/back.webp",
+        "packaging": "bottle",
+        "alt": {
+          "ar": "زجاجة فيتامين C",
+          "en": "Vitamin C bottle"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "60 قرصًا",
+          "en": "60 tablets"
+        },
+        "labelFact": {
+          "ar": "فيتامين C بتركيز 250 ملغ",
+          "en": "Vitamin C 250 mg"
+        }
+      }
+    },
+    {
+      "sku": "IK-VI-03",
+      "category": "vitamins-supplements",
+      "brand": "tidywell",
+      "productClass": "supplement",
+      "name": {
+        "ar": "زنك",
+        "en": "Zinc"
+      },
+      "subtitle": {
+        "ar": "زنك 10 ملغ | 60 قرصًا",
+        "en": "Zinc 10 mg | 60 tablets"
+      },
+      "regularPriceSar": 47,
+      "status": "sale",
+      "quantity": 18,
+      "media": {
+        "frontKey": "products/IK-VI-03/front.webp",
+        "backKey": "products/IK-VI-03/back.webp",
+        "packaging": "bottle",
+        "alt": {
+          "ar": "زجاجة زنك",
+          "en": "Zinc bottle"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "60 قرصًا",
+          "en": "60 tablets"
+        },
+        "labelFact": {
+          "ar": "زنك 10 ملغ",
+          "en": "Zinc 10 mg"
+        }
+      }
+    },
+    {
+      "sku": "IK-VI-04",
+      "category": "vitamins-supplements",
+      "brand": "tidywell",
+      "productClass": "supplement",
+      "name": {
+        "ar": "مغنيسيوم غليسينات",
+        "en": "Magnesium glycinate"
+      },
+      "subtitle": {
+        "ar": "مغنيسيوم 100 ملغ | 60 كبسولة",
+        "en": "Magnesium 100 mg | 60 capsules"
+      },
+      "regularPriceSar": 78,
+      "salePriceSar": 64,
+      "status": "sale",
+      "quantity": 21,
+      "media": {
+        "frontKey": "products/IK-VI-04/front.webp",
+        "backKey": "products/IK-VI-04/back.webp",
+        "packaging": "bottle",
+        "alt": {
+          "ar": "زجاجة مغنيسيوم غليسينات",
+          "en": "Magnesium glycinate bottle"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "60 كبسولة",
+          "en": "60 capsules"
+        },
+        "labelFact": {
+          "ar": "مغنيسيوم 100 ملغ",
+          "en": "Magnesium 100 mg"
+        }
+      }
+    },
+    {
+      "sku": "IK-VI-05",
+      "category": "vitamins-supplements",
+      "brand": "tidywell",
+      "productClass": "supplement",
+      "name": {
+        "ar": "فيتامين B12",
+        "en": "Vitamin B12"
+      },
+      "subtitle": {
+        "ar": "فيتامين B12 بتركيز 250 ميكروغرام | 60 قرصًا",
+        "en": "Vitamin B12 250 mcg | 60 tablets"
+      },
+      "regularPriceSar": 55,
+      "status": "sale",
+      "quantity": 24,
+      "media": {
+        "frontKey": "products/IK-VI-05/front.webp",
+        "backKey": "products/IK-VI-05/back.webp",
+        "packaging": "bottle",
+        "alt": {
+          "ar": "زجاجة فيتامين B12",
+          "en": "Vitamin B12 bottle"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "60 قرصًا",
+          "en": "60 tablets"
+        },
+        "labelFact": {
+          "ar": "فيتامين B12 بتركيز 250 ميكروغرام",
+          "en": "Vitamin B12 250 mcg"
+        }
+      }
+    },
+    {
+      "sku": "IK-VI-06",
+      "category": "vitamins-supplements",
+      "brand": "tidywell",
+      "productClass": "supplement",
+      "name": {
+        "ar": "أوميغا 3 من زيت السمك",
+        "en": "Fish oil omega-3"
+      },
+      "subtitle": {
+        "ar": "زيت سمك 1000 ملغ | 60 كبسولة هلامية",
+        "en": "Fish oil 1000 mg | 60 softgels"
+      },
+      "regularPriceSar": 89,
+      "status": "sale",
+      "quantity": 27,
+      "media": {
+        "frontKey": "products/IK-VI-06/front.webp",
+        "backKey": "products/IK-VI-06/back.webp",
+        "packaging": "bottle",
+        "alt": {
+          "ar": "زجاجة أوميغا 3 من زيت السمك",
+          "en": "Fish oil omega-3 bottle"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "60 كبسولة هلامية",
+          "en": "60 softgels"
+        },
+        "labelFact": {
+          "ar": "زيت سمك 1000 ملغ",
+          "en": "Fish oil 1000 mg"
+        },
+        "allergens": {
+          "ar": "تحتوي العبوة التجريبية على مكوّن من السمك.",
+          "en": "The sample label contains a fish-derived ingredient."
+        }
+      },
+      "qaScenarios": [
+        "allergen-fish"
+      ]
+    },
+    {
+      "sku": "IK-VI-07",
+      "category": "vitamins-supplements",
+      "brand": "tidywell",
+      "productClass": "supplement",
+      "name": {
+        "ar": "ألياف السيليوم",
+        "en": "Psyllium fiber"
+      },
+      "subtitle": {
+        "ar": "ألياف سيليوم | 150 غ",
+        "en": "Psyllium fiber | 150 g"
+      },
+      "regularPriceSar": 62,
+      "status": "sale",
+      "quantity": 30,
+      "media": {
+        "frontKey": "products/IK-VI-07/front.webp",
+        "backKey": "products/IK-VI-07/back.webp",
+        "packaging": "jar",
+        "alt": {
+          "ar": "عبوة بغطاء ألياف السيليوم",
+          "en": "Psyllium fiber jar"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "150 غ",
+          "en": "150 g"
+        },
+        "labelFact": {
+          "ar": "ألياف سيليوم",
+          "en": "Psyllium fiber"
+        }
+      }
+    },
+    {
+      "sku": "IK-VI-08",
+      "category": "vitamins-supplements",
+      "brand": "tidywell",
+      "productClass": "supplement",
+      "name": {
+        "ar": "ببتيدات الكولاجين غير المنكّهة",
+        "en": "Unflavored collagen peptides"
+      },
+      "subtitle": {
+        "ar": "ببتيدات الكولاجين | 180 غ",
+        "en": "Collagen peptides | 180 g"
+      },
+      "regularPriceSar": 96,
+      "status": "out",
+      "quantity": 0,
+      "media": {
+        "frontKey": "products/IK-VI-08/front.webp",
+        "backKey": "products/IK-VI-08/back.webp",
+        "packaging": "jar",
+        "alt": {
+          "ar": "عبوة بغطاء ببتيدات الكولاجين غير المنكّهة",
+          "en": "Unflavored collagen peptides jar"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "180 غ",
+          "en": "180 g"
+        },
+        "labelFact": {
+          "ar": "ببتيدات الكولاجين",
+          "en": "Collagen peptides"
+        }
+      },
+      "qaScenarios": [
+        "fully-out-of-stock"
+      ]
+    },
+    {
+      "sku": "IK-VI-09",
+      "category": "vitamins-supplements",
+      "brand": "tidywell",
+      "productClass": "supplement",
+      "name": {
+        "ar": "كالسيوم سترات",
+        "en": "Calcium citrate"
+      },
+      "subtitle": {
+        "ar": "كالسيوم 200 ملغ | 60 قرصًا",
+        "en": "Calcium 200 mg | 60 tablets"
+      },
+      "regularPriceSar": 63,
+      "status": "sale",
+      "quantity": 36,
+      "media": {
+        "frontKey": "products/IK-VI-09/front.webp",
+        "backKey": "products/IK-VI-09/back.webp",
+        "packaging": "bottle",
+        "alt": {
+          "ar": "زجاجة كالسيوم سترات",
+          "en": "Calcium citrate bottle"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "60 قرصًا",
+          "en": "60 tablets"
+        },
+        "labelFact": {
+          "ar": "كالسيوم 200 ملغ",
+          "en": "Calcium 200 mg"
+        }
+      }
+    },
+    {
+      "sku": "IK-VI-10",
+      "category": "vitamins-supplements",
+      "brand": "tidywell",
+      "productClass": "supplement",
+      "name": {
+        "ar": "مزيج فيتامينات B",
+        "en": "B-complex supplement"
+      },
+      "subtitle": {
+        "ar": "مجموعة فيتامينات B | 30 قرصًا",
+        "en": "B vitamins | 30 tablets"
+      },
+      "regularPriceSar": 58,
+      "status": "sale",
+      "quantity": 39,
+      "media": {
+        "frontKey": "products/IK-VI-10/front.webp",
+        "backKey": "products/IK-VI-10/back.webp",
+        "packaging": "bottle",
+        "alt": {
+          "ar": "زجاجة مزيج فيتامينات B",
+          "en": "B-complex supplement bottle"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "30 قرصًا",
+          "en": "30 tablets"
+        },
+        "labelFact": {
+          "ar": "مجموعة فيتامينات B",
+          "en": "B vitamins"
+        }
+      }
+    },
+    {
+      "sku": "IK-OR-01",
+      "category": "oral-care",
+      "brand": "linora",
+      "productClass": "personal-care",
+      "name": {
+        "ar": "فرشاة أسنان ناعمة",
+        "en": "Soft toothbrush"
+      },
+      "subtitle": {
+        "ar": "شعيرات ناعمة | فرشاة واحدة",
+        "en": "Soft bristles | 1 toothbrush"
+      },
+      "regularPriceSar": 19,
+      "status": "sale",
+      "quantity": 12,
+      "media": {
+        "frontKey": "products/IK-OR-01/front.webp",
+        "backKey": "products/IK-OR-01/back.webp",
+        "packaging": "box",
+        "alt": {
+          "ar": "علبة فرشاة أسنان ناعمة",
+          "en": "Soft toothbrush carton"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "فرشاة واحدة",
+          "en": "1 toothbrush"
+        },
+        "labelFact": {
+          "ar": "شعيرات ناعمة",
+          "en": "Soft bristles"
+        }
+      }
+    },
+    {
+      "sku": "IK-OR-02",
+      "category": "oral-care",
+      "brand": "linora",
+      "productClass": "personal-care",
+      "name": {
+        "ar": "معجون أسنان بالفلورايد",
+        "en": "Fluoride toothpaste"
+      },
+      "subtitle": {
+        "ar": "فلورايد | 75 مل",
+        "en": "Fluoride | 75 mL"
+      },
+      "regularPriceSar": 26,
+      "status": "sale",
+      "quantity": 15,
+      "media": {
+        "frontKey": "products/IK-OR-02/front.webp",
+        "backKey": "products/IK-OR-02/back.webp",
+        "packaging": "tube",
+        "alt": {
+          "ar": "أنبوب معجون أسنان بالفلورايد",
+          "en": "Fluoride toothpaste tube"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "75 مل",
+          "en": "75 mL"
+        },
+        "labelFact": {
+          "ar": "فلورايد",
+          "en": "Fluoride"
+        }
+      }
+    },
+    {
+      "sku": "IK-OR-03",
+      "category": "oral-care",
+      "brand": "linora",
+      "productClass": "personal-care",
+      "name": {
+        "ar": "خيط أسنان بالشمع",
+        "en": "Waxed dental floss"
+      },
+      "subtitle": {
+        "ar": "خيط مشمّع | 50 مترًا",
+        "en": "Waxed floss | 50 m"
+      },
+      "regularPriceSar": 18,
+      "status": "sale",
+      "quantity": 18,
+      "media": {
+        "frontKey": "products/IK-OR-03/front.webp",
+        "backKey": "products/IK-OR-03/back.webp",
+        "packaging": "box",
+        "alt": {
+          "ar": "علبة خيط أسنان بالشمع",
+          "en": "Waxed dental floss carton"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "50 مترًا",
+          "en": "50 m"
+        },
+        "labelFact": {
+          "ar": "خيط مشمّع",
+          "en": "Waxed floss"
+        }
+      }
+    },
+    {
+      "sku": "IK-OR-04",
+      "category": "oral-care",
+      "brand": "linora",
+      "productClass": "personal-care",
+      "name": {
+        "ar": "غسول فم خالٍ من الكحول",
+        "en": "Alcohol-free mouthwash"
+      },
+      "subtitle": {
+        "ar": "خالٍ من الكحول | 250 مل",
+        "en": "Alcohol-free | 250 mL"
+      },
+      "regularPriceSar": 34,
+      "salePriceSar": 28,
+      "status": "sale",
+      "quantity": 21,
+      "media": {
+        "frontKey": "products/IK-OR-04/front.webp",
+        "backKey": "products/IK-OR-04/back.webp",
+        "packaging": "bottle",
+        "alt": {
+          "ar": "زجاجة غسول فم خالٍ من الكحول",
+          "en": "Alcohol-free mouthwash bottle"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "250 مل",
+          "en": "250 mL"
+        },
+        "labelFact": {
+          "ar": "خالٍ من الكحول",
+          "en": "Alcohol-free"
+        }
+      }
+    },
+    {
+      "sku": "IK-OR-05",
+      "category": "oral-care",
+      "brand": "linora",
+      "productClass": "personal-care",
+      "name": {
+        "ar": "فرش بين الأسنان",
+        "en": "Interdental brushes"
+      },
+      "subtitle": {
+        "ar": "مقاسان | 6 فرش",
+        "en": "Two sizes | 6 brushes"
+      },
+      "regularPriceSar": 24,
+      "status": "sale",
+      "quantity": 23,
+      "media": {
+        "frontKey": "products/IK-OR-05/front.webp",
+        "backKey": "products/IK-OR-05/back.webp",
+        "packaging": "box",
+        "alt": {
+          "ar": "علبة فرش بين الأسنان",
+          "en": "Interdental brushes carton"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "6 فرش",
+          "en": "6 brushes"
+        },
+        "labelFact": {
+          "ar": "مقاسان",
+          "en": "Two sizes"
+        }
+      },
+      "variants": {
+        "option": {
+          "ar": "المقاس",
+          "en": "Size"
+        },
+        "values": [
+          {
+            "sku": "IK-OR-05-01",
+            "label": {
+              "ar": "صغير",
+              "en": "Small"
+            },
+            "priceSar": 24,
+            "quantity": 13
+          },
+          {
+            "sku": "IK-OR-05-02",
+            "label": {
+              "ar": "متوسط",
+              "en": "Medium"
+            },
+            "priceSar": 24,
+            "quantity": 10
+          }
+        ]
+      }
+    },
+    {
+      "sku": "IK-OR-06",
+      "category": "oral-care",
+      "brand": "linora",
+      "productClass": "personal-care",
+      "name": {
+        "ar": "فرشاة لتنظيف اللسان",
+        "en": "Tongue cleaning brush"
+      },
+      "subtitle": {
+        "ar": "رأس مرن | فرشاة واحدة",
+        "en": "Flexible head | 1 brush"
+      },
+      "regularPriceSar": 17,
+      "status": "sale",
+      "quantity": 27,
+      "media": {
+        "frontKey": "products/IK-OR-06/front.webp",
+        "backKey": "products/IK-OR-06/back.webp",
+        "packaging": "box",
+        "alt": {
+          "ar": "علبة فرشاة لتنظيف اللسان",
+          "en": "Tongue cleaning brush carton"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "فرشاة واحدة",
+          "en": "1 brush"
+        },
+        "labelFact": {
+          "ar": "رأس مرن",
+          "en": "Flexible head"
+        }
+      }
+    },
+    {
+      "sku": "IK-OR-07",
+      "category": "oral-care",
+      "brand": "linora",
+      "productClass": "personal-care",
+      "name": {
+        "ar": "علبة حفظ فرشاة السفر",
+        "en": "Travel toothbrush case"
+      },
+      "subtitle": {
+        "ar": "علبة مهواة | قطعة واحدة",
+        "en": "Vented case | 1 case"
+      },
+      "regularPriceSar": 14,
+      "status": "sale",
+      "quantity": 30,
+      "media": {
+        "frontKey": "products/IK-OR-07/front.webp",
+        "backKey": "products/IK-OR-07/back.webp",
+        "packaging": "box",
+        "alt": {
+          "ar": "علبة علبة حفظ فرشاة السفر",
+          "en": "Travel toothbrush case carton"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "قطعة واحدة",
+          "en": "1 case"
+        },
+        "labelFact": {
+          "ar": "علبة مهواة",
+          "en": "Vented case"
+        }
+      }
+    },
+    {
+      "sku": "IK-OR-08",
+      "category": "oral-care",
+      "brand": "linora",
+      "productClass": "personal-care",
+      "name": {
+        "ar": "رؤوس فرشاة أسنان بديلة",
+        "en": "Replacement brush heads"
+      },
+      "subtitle": {
+        "ar": "شعيرات ناعمة | رأسان",
+        "en": "Soft bristles | 2 heads"
+      },
+      "regularPriceSar": 45,
+      "status": "out",
+      "quantity": 0,
+      "media": {
+        "frontKey": "products/IK-OR-08/front.webp",
+        "backKey": "products/IK-OR-08/back.webp",
+        "packaging": "box",
+        "alt": {
+          "ar": "علبة رؤوس فرشاة أسنان بديلة",
+          "en": "Replacement brush heads carton"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "رأسان",
+          "en": "2 heads"
+        },
+        "labelFact": {
+          "ar": "شعيرات ناعمة",
+          "en": "Soft bristles"
+        }
+      }
+    },
+    {
+      "sku": "IK-OR-09",
+      "category": "oral-care",
+      "brand": "linora",
+      "productClass": "personal-care",
+      "name": {
+        "ar": "فرشاة أسنان للأطفال",
+        "en": "Kids’ toothbrush"
+      },
+      "subtitle": {
+        "ar": "مقبض صغير | فرشاة واحدة",
+        "en": "Small grip | 1 toothbrush"
+      },
+      "regularPriceSar": 17,
+      "status": "sale",
+      "quantity": 36,
+      "media": {
+        "frontKey": "products/IK-OR-09/front.webp",
+        "backKey": "products/IK-OR-09/back.webp",
+        "packaging": "box",
+        "alt": {
+          "ar": "علبة فرشاة أسنان للأطفال",
+          "en": "Kids’ toothbrush carton"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "فرشاة واحدة",
+          "en": "1 toothbrush"
+        },
+        "labelFact": {
+          "ar": "مقبض صغير",
+          "en": "Small grip"
+        }
+      }
+    },
+    {
+      "sku": "IK-OR-10",
+      "category": "oral-care",
+      "brand": "linora",
+      "productClass": "personal-care",
+      "name": {
+        "ar": "أعواد خيط الأسنان",
+        "en": "Floss picks"
+      },
+      "subtitle": {
+        "ar": "خيط بالشمع | 30 عودًا",
+        "en": "Waxed floss | 30 picks"
+      },
+      "regularPriceSar": 22,
+      "status": "sale",
+      "quantity": 39,
+      "media": {
+        "frontKey": "products/IK-OR-10/front.webp",
+        "backKey": "products/IK-OR-10/back.webp",
+        "packaging": "pouch",
+        "alt": {
+          "ar": "كيس أعواد خيط الأسنان",
+          "en": "Floss picks pouch"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "30 عودًا",
+          "en": "30 picks"
+        },
+        "labelFact": {
+          "ar": "خيط بالشمع",
+          "en": "Waxed floss"
+        }
+      }
+    },
+    {
+      "sku": "IK-BA-01",
+      "category": "mother-baby",
+      "brand": "noorday",
+      "productClass": "personal-care",
+      "name": {
+        "ar": "غسول لطيف للطفل",
+        "en": "Gentle baby wash"
+      },
+      "subtitle": {
+        "ar": "غسول | 200 مل",
+        "en": "Baby wash | 200 mL"
+      },
+      "regularPriceSar": 43,
+      "status": "sale",
+      "quantity": 12,
+      "media": {
+        "frontKey": "products/IK-BA-01/front.webp",
+        "backKey": "products/IK-BA-01/back.webp",
+        "packaging": "bottle",
+        "alt": {
+          "ar": "زجاجة غسول لطيف للطفل",
+          "en": "Gentle baby wash bottle"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "200 مل",
+          "en": "200 mL"
+        },
+        "labelFact": {
+          "ar": "غسول",
+          "en": "Baby wash"
+        }
+      }
+    },
+    {
+      "sku": "IK-BA-02",
+      "category": "mother-baby",
+      "brand": "linora",
+      "productClass": "personal-care",
+      "name": {
+        "ar": "مناديل مائية للطفل",
+        "en": "Baby water wipes"
+      },
+      "subtitle": {
+        "ar": "مناديل مائية | 60 منديلًا",
+        "en": "Water wipes | 60 wipes"
+      },
+      "regularPriceSar": 22,
+      "salePriceSar": 18,
+      "status": "sale",
+      "quantity": 15,
+      "media": {
+        "frontKey": "products/IK-BA-02/front.webp",
+        "backKey": "products/IK-BA-02/back.webp",
+        "packaging": "pouch",
+        "alt": {
+          "ar": "كيس مناديل مائية للطفل",
+          "en": "Baby water wipes pouch"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "60 منديلًا",
+          "en": "60 wipes"
+        },
+        "labelFact": {
+          "ar": "مناديل مائية",
+          "en": "Water wipes"
+        }
+      }
+    },
+    {
+      "sku": "IK-BA-03",
+      "category": "mother-baby",
+      "brand": "noorday",
+      "productClass": "personal-care",
+      "name": {
+        "ar": "كريم مرطب للطفل",
+        "en": "Baby moisturizing cream"
+      },
+      "subtitle": {
+        "ar": "كريم | 100 مل",
+        "en": "Moisturizing cream | 100 mL"
+      },
+      "regularPriceSar": 46,
+      "status": "sale",
+      "quantity": 18,
+      "media": {
+        "frontKey": "products/IK-BA-03/front.webp",
+        "backKey": "products/IK-BA-03/back.webp",
+        "packaging": "tube",
+        "alt": {
+          "ar": "أنبوب كريم مرطب للطفل",
+          "en": "Baby moisturizing cream tube"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "100 مل",
+          "en": "100 mL"
+        },
+        "labelFact": {
+          "ar": "كريم",
+          "en": "Moisturizing cream"
+        }
+      }
+    },
+    {
+      "sku": "IK-BA-04",
+      "category": "mother-baby",
+      "brand": "linora",
+      "productClass": "personal-care",
+      "name": {
+        "ar": "شامبو لطيف للطفل",
+        "en": "Gentle baby shampoo"
+      },
+      "subtitle": {
+        "ar": "شامبو | 150 مل",
+        "en": "Baby shampoo | 150 mL"
+      },
+      "regularPriceSar": 39,
+      "status": "sale",
+      "quantity": 21,
+      "media": {
+        "frontKey": "products/IK-BA-04/front.webp",
+        "backKey": "products/IK-BA-04/back.webp",
+        "packaging": "bottle",
+        "alt": {
+          "ar": "زجاجة شامبو لطيف للطفل",
+          "en": "Gentle baby shampoo bottle"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "150 مل",
+          "en": "150 mL"
+        },
+        "labelFact": {
+          "ar": "شامبو",
+          "en": "Baby shampoo"
+        }
+      }
+    },
+    {
+      "sku": "IK-BA-05",
+      "category": "mother-baby",
+      "brand": "noorday",
+      "productClass": "personal-care",
+      "name": {
+        "ar": "منشفة قطنية للطفل",
+        "en": "Cotton baby towel"
+      },
+      "subtitle": {
+        "ar": "قطن | قطعة واحدة",
+        "en": "Cotton | 1 towel"
+      },
+      "regularPriceSar": 61,
+      "salePriceSar": 49,
+      "status": "sale",
+      "quantity": 24,
+      "media": {
+        "frontKey": "products/IK-BA-05/front.webp",
+        "backKey": "products/IK-BA-05/back.webp",
+        "packaging": "box",
+        "alt": {
+          "ar": "علبة منشفة قطنية للطفل",
+          "en": "Cotton baby towel carton"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "قطعة واحدة",
+          "en": "1 towel"
+        },
+        "labelFact": {
+          "ar": "قطن",
+          "en": "Cotton"
+        }
+      }
+    },
+    {
+      "sku": "IK-BA-06",
+      "category": "mother-baby",
+      "brand": "linora",
+      "productClass": "personal-care",
+      "name": {
+        "ar": "أقراص رضاعة قطنية",
+        "en": "Cotton nursing pads"
+      },
+      "subtitle": {
+        "ar": "قطن | 12 قرصًا",
+        "en": "Cotton | 12 pads"
+      },
+      "regularPriceSar": 35,
+      "status": "sale",
+      "quantity": 27,
+      "media": {
+        "frontKey": "products/IK-BA-06/front.webp",
+        "backKey": "products/IK-BA-06/back.webp",
+        "packaging": "box",
+        "alt": {
+          "ar": "علبة أقراص رضاعة قطنية",
+          "en": "Cotton nursing pads carton"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "12 قرصًا",
+          "en": "12 pads"
+        },
+        "labelFact": {
+          "ar": "قطن",
+          "en": "Cotton"
+        }
+      }
+    },
+    {
+      "sku": "IK-BA-07",
+      "category": "mother-baby",
+      "brand": "noorday",
+      "productClass": "personal-care",
+      "name": {
+        "ar": "مشط وفرشاة للطفل",
+        "en": "Baby comb and brush set"
+      },
+      "subtitle": {
+        "ar": "طقم عناية | قطعتان",
+        "en": "Grooming set | 2 pieces"
+      },
+      "regularPriceSar": 32,
+      "status": "sale",
+      "quantity": 30,
+      "media": {
+        "frontKey": "products/IK-BA-07/front.webp",
+        "backKey": "products/IK-BA-07/back.webp",
+        "packaging": "box",
+        "alt": {
+          "ar": "علبة مشط وفرشاة للطفل",
+          "en": "Baby comb and brush set carton"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "قطعتان",
+          "en": "2 pieces"
+        },
+        "labelFact": {
+          "ar": "طقم عناية",
+          "en": "Grooming set"
+        }
+      }
+    },
+    {
+      "sku": "IK-BA-08",
+      "category": "mother-baby",
+      "brand": "linora",
+      "productClass": "personal-care",
+      "name": {
+        "ar": "بلسم طفل خالٍ من العطر",
+        "en": "Fragrance-free baby balm"
+      },
+      "subtitle": {
+        "ar": "بلسم خالٍ من العطر | 50 غ",
+        "en": "Fragrance-free balm | 50 g"
+      },
+      "regularPriceSar": 42,
+      "status": "out",
+      "quantity": 0,
+      "media": {
+        "frontKey": "products/IK-BA-08/front.webp",
+        "backKey": "products/IK-BA-08/back.webp",
+        "packaging": "jar",
+        "alt": {
+          "ar": "عبوة بغطاء بلسم طفل خالٍ من العطر",
+          "en": "Fragrance-free baby balm jar"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "50 غ",
+          "en": "50 g"
+        },
+        "labelFact": {
+          "ar": "بلسم خالٍ من العطر",
+          "en": "Fragrance-free balm"
+        }
+      }
+    },
+    {
+      "sku": "IK-BA-09",
+      "category": "mother-baby",
+      "brand": "noorday",
+      "productClass": "personal-care",
+      "name": {
+        "ar": "حفاضات للطفل",
+        "en": "Baby diapers"
+      },
+      "subtitle": {
+        "ar": "مقاسات حسب العبوة | 30 حفاضة",
+        "en": "Sizes by pack | 30 diapers"
+      },
+      "regularPriceSar": 54,
+      "status": "sale",
+      "quantity": 16,
+      "media": {
+        "frontKey": "products/IK-BA-09/front.webp",
+        "backKey": "products/IK-BA-09/back.webp",
+        "packaging": "pouch",
+        "alt": {
+          "ar": "كيس حفاضات للطفل",
+          "en": "Baby diapers pouch"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "30 حفاضة",
+          "en": "30 diapers"
+        },
+        "labelFact": {
+          "ar": "مقاسات حسب العبوة",
+          "en": "Sizes by pack"
+        }
+      },
+      "variants": {
+        "option": {
+          "ar": "المقاس",
+          "en": "Size"
+        },
+        "values": [
+          {
+            "sku": "IK-BA-09-01",
+            "label": {
+              "ar": "مقاس 2",
+              "en": "Size 2"
+            },
+            "priceSar": 54,
+            "quantity": 9
+          },
+          {
+            "sku": "IK-BA-09-02",
+            "label": {
+              "ar": "مقاس 3",
+              "en": "Size 3"
+            },
+            "priceSar": 56,
+            "quantity": 7
+          },
+          {
+            "sku": "IK-BA-09-03",
+            "label": {
+              "ar": "مقاس 4",
+              "en": "Size 4"
+            },
+            "priceSar": 58,
+            "quantity": 0
+          }
+        ]
+      }
+    },
+    {
+      "sku": "IK-BA-10",
+      "category": "mother-baby",
+      "brand": "linora",
+      "productClass": "personal-care",
+      "name": {
+        "ar": "مناديل قطنية قابلة للغسل",
+        "en": "Washable cotton cloths"
+      },
+      "subtitle": {
+        "ar": "قطن | 4 قطع",
+        "en": "Cotton | 4 cloths"
+      },
+      "regularPriceSar": 31,
+      "status": "sale",
+      "quantity": 39,
+      "media": {
+        "frontKey": "products/IK-BA-10/front.webp",
+        "backKey": "products/IK-BA-10/back.webp",
+        "packaging": "box",
+        "alt": {
+          "ar": "علبة مناديل قطنية قابلة للغسل",
+          "en": "Washable cotton cloths carton"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "4 قطع",
+          "en": "4 cloths"
+        },
+        "labelFact": {
+          "ar": "قطن",
+          "en": "Cotton"
+        }
+      }
+    },
+    {
+      "sku": "IK-FA-01",
+      "category": "first-aid",
+      "brand": "stillmark",
+      "productClass": "device",
+      "name": {
+        "ar": "ضمادات لاصقة متنوعة",
+        "en": "Assorted adhesive bandages"
+      },
+      "subtitle": {
+        "ar": "مقاسات متنوعة | 24 ضمادة",
+        "en": "Assorted sizes | 24 bandages"
+      },
+      "regularPriceSar": 23,
+      "salePriceSar": 18,
+      "status": "sale",
+      "quantity": 12,
+      "media": {
+        "frontKey": "products/IK-FA-01/front.webp",
+        "backKey": "products/IK-FA-01/back.webp",
+        "packaging": "box",
+        "alt": {
+          "ar": "علبة ضمادات لاصقة متنوعة",
+          "en": "Assorted adhesive bandages carton"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "24 ضمادة",
+          "en": "24 bandages"
+        },
+        "labelFact": {
+          "ar": "مقاسات متنوعة",
+          "en": "Assorted sizes"
+        }
+      },
+      "qaScenarios": [
+        "coupon-cart"
+      ]
+    },
+    {
+      "sku": "IK-FA-02",
+      "category": "first-aid",
+      "brand": "stillmark",
+      "productClass": "device",
+      "name": {
+        "ar": "شاش معقم",
+        "en": "Sterile gauze pads"
+      },
+      "subtitle": {
+        "ar": "شاش مغلف فرديًا | 10 قطع",
+        "en": "Individually wrapped gauze | 10 pads"
+      },
+      "regularPriceSar": 18,
+      "status": "sale",
+      "quantity": 15,
+      "media": {
+        "frontKey": "products/IK-FA-02/front.webp",
+        "backKey": "products/IK-FA-02/back.webp",
+        "packaging": "box",
+        "alt": {
+          "ar": "علبة شاش معقم",
+          "en": "Sterile gauze pads carton"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "10 قطع",
+          "en": "10 pads"
+        },
+        "labelFact": {
+          "ar": "شاش مغلف فرديًا",
+          "en": "Individually wrapped gauze"
+        }
+      }
+    },
+    {
+      "sku": "IK-FA-03",
+      "category": "first-aid",
+      "brand": "stillmark",
+      "productClass": "device",
+      "name": {
+        "ar": "لفافة ضماد مرن",
+        "en": "Elastic bandage roll"
+      },
+      "subtitle": {
+        "ar": "ضماد مرن | لفافة واحدة",
+        "en": "Elastic bandage | 1 roll"
+      },
+      "regularPriceSar": 29,
+      "status": "sale",
+      "quantity": 18,
+      "media": {
+        "frontKey": "products/IK-FA-03/front.webp",
+        "backKey": "products/IK-FA-03/back.webp",
+        "packaging": "box",
+        "alt": {
+          "ar": "علبة لفافة ضماد مرن",
+          "en": "Elastic bandage roll carton"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "لفافة واحدة",
+          "en": "1 roll"
+        },
+        "labelFact": {
+          "ar": "ضماد مرن",
+          "en": "Elastic bandage"
+        }
+      }
+    },
+    {
+      "sku": "IK-FA-04",
+      "category": "first-aid",
+      "brand": "stillmark",
+      "productClass": "device",
+      "name": {
+        "ar": "شريط تثبيت ورقي",
+        "en": "Paper dressing tape"
+      },
+      "subtitle": {
+        "ar": "شريط ورقي | لفافة واحدة",
+        "en": "Paper tape | 1 roll"
+      },
+      "regularPriceSar": 15,
+      "status": "sale",
+      "quantity": 21,
+      "media": {
+        "frontKey": "products/IK-FA-04/front.webp",
+        "backKey": "products/IK-FA-04/back.webp",
+        "packaging": "box",
+        "alt": {
+          "ar": "علبة شريط تثبيت ورقي",
+          "en": "Paper dressing tape carton"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "لفافة واحدة",
+          "en": "1 roll"
+        },
+        "labelFact": {
+          "ar": "شريط ورقي",
+          "en": "Paper tape"
+        }
+      }
+    },
+    {
+      "sku": "IK-FA-05",
+      "category": "first-aid",
+      "brand": "stillmark",
+      "productClass": "device",
+      "name": {
+        "ar": "علبة مستلزمات الإسعاف",
+        "en": "First-aid supply case"
+      },
+      "subtitle": {
+        "ar": "علبة تخزين | علبة واحدة",
+        "en": "Storage case | 1 case"
+      },
+      "regularPriceSar": 58,
+      "status": "sale",
+      "quantity": 24,
+      "media": {
+        "frontKey": "products/IK-FA-05/front.webp",
+        "backKey": "products/IK-FA-05/back.webp",
+        "packaging": "box",
+        "alt": {
+          "ar": "علبة علبة مستلزمات الإسعاف",
+          "en": "First-aid supply case carton"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "علبة واحدة",
+          "en": "1 case"
+        },
+        "labelFact": {
+          "ar": "علبة تخزين",
+          "en": "Storage case"
+        }
+      }
+    },
+    {
+      "sku": "IK-FA-06",
+      "category": "first-aid",
+      "brand": "stillmark",
+      "productClass": "device",
+      "name": {
+        "ar": "ضمادات رغوية غير لاصقة",
+        "en": "Non-adhesive foam dressings"
+      },
+      "subtitle": {
+        "ar": "رغوة | 5 قطع",
+        "en": "Foam dressing | 5 dressings"
+      },
+      "regularPriceSar": 32,
+      "status": "out",
+      "quantity": 0,
+      "media": {
+        "frontKey": "products/IK-FA-06/front.webp",
+        "backKey": "products/IK-FA-06/back.webp",
+        "packaging": "box",
+        "alt": {
+          "ar": "علبة ضمادات رغوية غير لاصقة",
+          "en": "Non-adhesive foam dressings carton"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "5 قطع",
+          "en": "5 dressings"
+        },
+        "labelFact": {
+          "ar": "رغوة",
+          "en": "Foam dressing"
+        }
+      }
+    },
+    {
+      "sku": "IK-FA-07",
+      "category": "first-aid",
+      "brand": "stillmark",
+      "productClass": "device",
+      "name": {
+        "ar": "مقص ضمادات",
+        "en": "Bandage scissors"
+      },
+      "subtitle": {
+        "ar": "فولاذ مقاوم للصدأ | قطعة واحدة",
+        "en": "Stainless steel | 1 pair"
+      },
+      "regularPriceSar": 33,
+      "status": "sale",
+      "quantity": 30,
+      "media": {
+        "frontKey": "products/IK-FA-07/front.webp",
+        "backKey": "products/IK-FA-07/back.webp",
+        "packaging": "box",
+        "alt": {
+          "ar": "علبة مقص ضمادات",
+          "en": "Bandage scissors carton"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "قطعة واحدة",
+          "en": "1 pair"
+        },
+        "labelFact": {
+          "ar": "فولاذ مقاوم للصدأ",
+          "en": "Stainless steel"
+        }
+      }
+    },
+    {
+      "sku": "IK-FA-08",
+      "category": "first-aid",
+      "brand": "stillmark",
+      "productClass": "device",
+      "name": {
+        "ar": "كمادة تبريد قابلة لإعادة الاستخدام",
+        "en": "Reusable cooling pack"
+      },
+      "subtitle": {
+        "ar": "هلام | قطعة واحدة",
+        "en": "Gel pack | 1 pack"
+      },
+      "regularPriceSar": 27,
+      "status": "sale",
+      "quantity": 33,
+      "media": {
+        "frontKey": "products/IK-FA-08/front.webp",
+        "backKey": "products/IK-FA-08/back.webp",
+        "packaging": "box",
+        "alt": {
+          "ar": "علبة كمادة تبريد قابلة لإعادة الاستخدام",
+          "en": "Reusable cooling pack carton"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "قطعة واحدة",
+          "en": "1 pack"
+        },
+        "labelFact": {
+          "ar": "هلام",
+          "en": "Gel pack"
+        }
+      }
+    },
+    {
+      "sku": "IK-FA-09",
+      "category": "first-aid",
+      "brand": "stillmark",
+      "productClass": "device",
+      "name": {
+        "ar": "قفازات نيتريل خالية من البودرة",
+        "en": "Powder-free nitrile gloves"
+      },
+      "subtitle": {
+        "ar": "نيتريل | 50 قفازًا",
+        "en": "Nitrile | 50 gloves"
+      },
+      "regularPriceSar": 41,
+      "status": "sale",
+      "quantity": 27,
+      "media": {
+        "frontKey": "products/IK-FA-09/front.webp",
+        "backKey": "products/IK-FA-09/back.webp",
+        "packaging": "box",
+        "alt": {
+          "ar": "علبة قفازات نيتريل خالية من البودرة",
+          "en": "Powder-free nitrile gloves carton"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "50 قفازًا",
+          "en": "50 gloves"
+        },
+        "labelFact": {
+          "ar": "نيتريل",
+          "en": "Nitrile"
+        }
+      },
+      "variants": {
+        "option": {
+          "ar": "المقاس",
+          "en": "Size"
+        },
+        "values": [
+          {
+            "sku": "IK-FA-09-01",
+            "label": {
+              "ar": "صغير",
+              "en": "Small"
+            },
+            "priceSar": 41,
+            "quantity": 8
+          },
+          {
+            "sku": "IK-FA-09-02",
+            "label": {
+              "ar": "متوسط",
+              "en": "Medium"
+            },
+            "priceSar": 41,
+            "quantity": 11
+          },
+          {
+            "sku": "IK-FA-09-03",
+            "label": {
+              "ar": "كبير",
+              "en": "Large"
+            },
+            "priceSar": 43,
+            "quantity": 8
+          }
+        ]
+      }
+    },
+    {
+      "sku": "IK-FA-10",
+      "category": "first-aid",
+      "brand": "stillmark",
+      "productClass": "device",
+      "name": {
+        "ar": "لفافة شاش قطنية",
+        "en": "Cotton gauze roll"
+      },
+      "subtitle": {
+        "ar": "قطن | لفافتان",
+        "en": "Cotton | 2 rolls"
+      },
+      "regularPriceSar": 18,
+      "status": "sale",
+      "quantity": 39,
+      "media": {
+        "frontKey": "products/IK-FA-10/front.webp",
+        "backKey": "products/IK-FA-10/back.webp",
+        "packaging": "box",
+        "alt": {
+          "ar": "علبة لفافة شاش قطنية",
+          "en": "Cotton gauze roll carton"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "لفافتان",
+          "en": "2 rolls"
+        },
+        "labelFact": {
+          "ar": "قطن",
+          "en": "Cotton"
+        }
+      }
+    },
+    {
+      "sku": "IK-HO-01",
+      "category": "home-wellness",
+      "brand": "stillmark",
+      "productClass": "device",
+      "name": {
+        "ar": "ميزان حرارة رقمي",
+        "en": "Digital thermometer"
+      },
+      "subtitle": {
+        "ar": "شاشة رقمية | جهاز واحد",
+        "en": "Digital display | 1 device"
+      },
+      "regularPriceSar": 57,
+      "salePriceSar": 47,
+      "status": "sale",
+      "quantity": 12,
+      "media": {
+        "frontKey": "products/IK-HO-01/front.webp",
+        "backKey": "products/IK-HO-01/back.webp",
+        "packaging": "box",
+        "alt": {
+          "ar": "علبة ميزان حرارة رقمي",
+          "en": "Digital thermometer carton"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "جهاز واحد",
+          "en": "1 device"
+        },
+        "labelFact": {
+          "ar": "شاشة رقمية",
+          "en": "Digital display"
+        }
+      }
+    },
+    {
+      "sku": "IK-HO-02",
+      "category": "home-wellness",
+      "brand": "stillmark",
+      "productClass": "device",
+      "name": {
+        "ar": "جهاز قياس ضغط للذراع",
+        "en": "Upper-arm blood pressure monitor"
+      },
+      "subtitle": {
+        "ar": "شاشة رقمية | جهاز واحد",
+        "en": "Digital display | 1 device"
+      },
+      "regularPriceSar": 199,
+      "status": "sale",
+      "quantity": 15,
+      "media": {
+        "frontKey": "products/IK-HO-02/front.webp",
+        "backKey": "products/IK-HO-02/back.webp",
+        "packaging": "box",
+        "alt": {
+          "ar": "علبة جهاز قياس ضغط للذراع",
+          "en": "Upper-arm blood pressure monitor carton"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "جهاز واحد",
+          "en": "1 device"
+        },
+        "labelFact": {
+          "ar": "شاشة رقمية",
+          "en": "Digital display"
+        }
+      },
+      "qaScenarios": [
+        "measurement-device"
+      ]
+    },
+    {
+      "sku": "IK-HO-03",
+      "category": "home-wellness",
+      "brand": "stillmark",
+      "productClass": "personal-care",
+      "name": {
+        "ar": "منظم أقراص أسبوعي",
+        "en": "Weekly pill organizer"
+      },
+      "subtitle": {
+        "ar": "7 أقسام | قطعة واحدة",
+        "en": "7 compartments | 1 organizer"
+      },
+      "regularPriceSar": 24,
+      "status": "sale",
+      "quantity": 18,
+      "media": {
+        "frontKey": "products/IK-HO-03/front.webp",
+        "backKey": "products/IK-HO-03/back.webp",
+        "packaging": "box",
+        "alt": {
+          "ar": "علبة منظم أقراص أسبوعي",
+          "en": "Weekly pill organizer carton"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "قطعة واحدة",
+          "en": "1 organizer"
+        },
+        "labelFact": {
+          "ar": "7 أقسام",
+          "en": "7 compartments"
+        }
+      }
+    },
+    {
+      "sku": "IK-HO-04",
+      "category": "home-wellness",
+      "brand": "stillmark",
+      "productClass": "personal-care",
+      "name": {
+        "ar": "ميزان رقمي للحمام",
+        "en": "Digital bathroom scale"
+      },
+      "subtitle": {
+        "ar": "شاشة رقمية | جهاز واحد",
+        "en": "Digital display | 1 device"
+      },
+      "regularPriceSar": 93,
+      "status": "sale",
+      "quantity": 21,
+      "media": {
+        "frontKey": "products/IK-HO-04/front.webp",
+        "backKey": "products/IK-HO-04/back.webp",
+        "packaging": "box",
+        "alt": {
+          "ar": "علبة ميزان رقمي للحمام",
+          "en": "Digital bathroom scale carton"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "جهاز واحد",
+          "en": "1 device"
+        },
+        "labelFact": {
+          "ar": "شاشة رقمية",
+          "en": "Digital display"
+        }
+      }
+    },
+    {
+      "sku": "IK-HO-05",
+      "category": "home-wellness",
+      "brand": "stillmark",
+      "productClass": "personal-care",
+      "name": {
+        "ar": "قناع عين قابل لإعادة الاستخدام",
+        "en": "Reusable eye mask"
+      },
+      "subtitle": {
+        "ar": "قماش ناعم | قطعة واحدة",
+        "en": "Soft fabric | 1 mask"
+      },
+      "regularPriceSar": 32,
+      "status": "out",
+      "quantity": 0,
+      "media": {
+        "frontKey": "products/IK-HO-05/front.webp",
+        "backKey": "products/IK-HO-05/back.webp",
+        "packaging": "box",
+        "alt": {
+          "ar": "علبة قناع عين قابل لإعادة الاستخدام",
+          "en": "Reusable eye mask carton"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "قطعة واحدة",
+          "en": "1 mask"
+        },
+        "labelFact": {
+          "ar": "قماش ناعم",
+          "en": "Soft fabric"
+        }
+      }
+    },
+    {
+      "sku": "IK-HO-06",
+      "category": "home-wellness",
+      "brand": "stillmark",
+      "productClass": "personal-care",
+      "name": {
+        "ar": "عبوة ماء دافئ بغطاء",
+        "en": "Covered warm-water bottle"
+      },
+      "subtitle": {
+        "ar": "غطاء قماشي | 2 لتر",
+        "en": "Fabric cover | 2 L"
+      },
+      "regularPriceSar": 45,
+      "status": "sale",
+      "quantity": 27,
+      "media": {
+        "frontKey": "products/IK-HO-06/front.webp",
+        "backKey": "products/IK-HO-06/back.webp",
+        "packaging": "box",
+        "alt": {
+          "ar": "علبة عبوة ماء دافئ بغطاء",
+          "en": "Covered warm-water bottle carton"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "2 لتر",
+          "en": "2 L"
+        },
+        "labelFact": {
+          "ar": "غطاء قماشي",
+          "en": "Fabric cover"
+        }
+      }
+    },
+    {
+      "sku": "IK-HO-07",
+      "category": "home-wellness",
+      "brand": "stillmark",
+      "productClass": "personal-care",
+      "name": {
+        "ar": "حافظة سفر للمستلزمات الشخصية",
+        "en": "Travel care organizer"
+      },
+      "subtitle": {
+        "ar": "حافظة بسحاب | قطعة واحدة",
+        "en": "Zip organizer | 1 organizer"
+      },
+      "regularPriceSar": 37,
+      "status": "sale",
+      "quantity": 30,
+      "media": {
+        "frontKey": "products/IK-HO-07/front.webp",
+        "backKey": "products/IK-HO-07/back.webp",
+        "packaging": "pouch",
+        "alt": {
+          "ar": "كيس حافظة سفر للمستلزمات الشخصية",
+          "en": "Travel care organizer pouch"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "قطعة واحدة",
+          "en": "1 organizer"
+        },
+        "labelFact": {
+          "ar": "حافظة بسحاب",
+          "en": "Zip organizer"
+        }
+      }
+    },
+    {
+      "sku": "IK-HO-08",
+      "category": "home-wellness",
+      "brand": "stillmark",
+      "productClass": "personal-care",
+      "name": {
+        "ar": "دعامة رسغ مرنة",
+        "en": "Elastic wrist support"
+      },
+      "subtitle": {
+        "ar": "قماش مرن | قطعة واحدة",
+        "en": "Elastic fabric | 1 support"
+      },
+      "regularPriceSar": 42,
+      "status": "sale",
+      "quantity": 12,
+      "media": {
+        "frontKey": "products/IK-HO-08/front.webp",
+        "backKey": "products/IK-HO-08/back.webp",
+        "packaging": "box",
+        "alt": {
+          "ar": "علبة دعامة رسغ مرنة",
+          "en": "Elastic wrist support carton"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "قطعة واحدة",
+          "en": "1 support"
+        },
+        "labelFact": {
+          "ar": "قماش مرن",
+          "en": "Elastic fabric"
+        }
+      },
+      "variants": {
+        "option": {
+          "ar": "المقاس",
+          "en": "Size"
+        },
+        "values": [
+          {
+            "sku": "IK-HO-08-01",
+            "label": {
+              "ar": "صغير/متوسط",
+              "en": "S/M"
+            },
+            "priceSar": 42,
+            "quantity": 8
+          },
+          {
+            "sku": "IK-HO-08-02",
+            "label": {
+              "ar": "كبير/كبير جدًا",
+              "en": "L/XL"
+            },
+            "priceSar": 49,
+            "quantity": 4
+          }
+        ]
+      }
+    },
+    {
+      "sku": "IK-HO-09",
+      "category": "home-wellness",
+      "brand": "stillmark",
+      "productClass": "personal-care",
+      "name": {
+        "ar": "وسادة قماشية للعين",
+        "en": "Fabric eye pillow"
+      },
+      "subtitle": {
+        "ar": "غطاء قماشي | قطعة واحدة",
+        "en": "Fabric cover | 1 pillow"
+      },
+      "regularPriceSar": 36,
+      "status": "sale",
+      "quantity": 36,
+      "media": {
+        "captureOnlyImageFallback": true,
+        "frontKey": "products/IK-HO-09/front.webp",
+        "backKey": "products/IK-HO-09/back.webp",
+        "packaging": "box",
+        "alt": {
+          "ar": "علبة وسادة قماشية للعين",
+          "en": "Fabric eye pillow carton"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "قطعة واحدة",
+          "en": "1 pillow"
+        },
+        "labelFact": {
+          "ar": "غطاء قماشي",
+          "en": "Fabric cover"
+        }
+      },
+      "qaScenarios": [
+        "native-image-fallback"
+      ]
+    },
+    {
+      "sku": "IK-HO-10",
+      "category": "home-wellness",
+      "brand": "stillmark",
+      "productClass": "cosmetic",
+      "name": {
+        "ar": "لوشن ترطيب يومي لليدين",
+        "en": "Daily hand lotion"
+      },
+      "subtitle": {
+        "ar": "لوشن | 75 مل",
+        "en": "Hand lotion | 75 mL"
+      },
+      "regularPriceSar": 29,
+      "status": "sale",
+      "quantity": 39,
+      "media": {
+        "frontKey": "products/IK-HO-10/front.webp",
+        "backKey": "products/IK-HO-10/back.webp",
+        "packaging": "tube",
+        "alt": {
+          "ar": "أنبوب لوشن ترطيب يومي لليدين",
+          "en": "Daily hand lotion tube"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "75 مل",
+          "en": "75 mL"
+        },
+        "labelFact": {
+          "ar": "لوشن",
+          "en": "Hand lotion"
+        }
+      }
+    },
+    {
+      "sku": "IK-ME-01",
+      "category": "medicines",
+      "brand": "ikseer-pharma",
+      "productClass": "medicine",
+      "name": {
+        "ar": "باراسيتامول 500 ملغ",
+        "en": "Paracetamol 500 mg"
+      },
+      "subtitle": {
+        "ar": "باراسيتامول 500 ملغ | 24 قرص",
+        "en": "Paracetamol 500 mg | 24 tablets"
+      },
+      "regularPriceSar": 9,
+      "salePriceSar": 7.5,
+      "status": "sale",
+      "quantity": 60,
+      "media": {
+        "frontKey": "products/IK-ME-01/front.webp",
+        "backKey": "products/IK-ME-01/back.webp",
+        "packaging": "box",
+        "alt": {
+          "ar": "علبة باراسيتامول 500 ملغ",
+          "en": "Paracetamol 500 mg box"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "24 قرص",
+          "en": "24 tablets"
+        },
+        "labelFact": {
+          "ar": "باراسيتامول 500 ملغ",
+          "en": "Paracetamol 500 mg"
+        }
+      },
+      "tags": [
+        "medicine"
+      ],
+      "qaScenarios": [
+        "medicine-on-sale-no-deal"
+      ]
+    },
+    {
+      "sku": "IK-ME-02",
+      "category": "medicines",
+      "brand": "ikseer-pharma",
+      "productClass": "medicine",
+      "name": {
+        "ar": "إيبوبروفين 200 ملغ",
+        "en": "Ibuprofen 200 mg"
+      },
+      "subtitle": {
+        "ar": "إيبوبروفين 200 ملغ | 20 قرص",
+        "en": "Ibuprofen 200 mg | 20 tablets"
+      },
+      "regularPriceSar": 14,
+      "status": "sale",
+      "quantity": 40,
+      "media": {
+        "frontKey": "products/IK-ME-02/front.webp",
+        "backKey": "products/IK-ME-02/back.webp",
+        "packaging": "box",
+        "alt": {
+          "ar": "علبة إيبوبروفين 200 ملغ",
+          "en": "Ibuprofen 200 mg box"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "20 قرص",
+          "en": "20 tablets"
+        },
+        "labelFact": {
+          "ar": "إيبوبروفين 200 ملغ",
+          "en": "Ibuprofen 200 mg"
+        }
+      },
+      "tags": [
+        "medicine"
+      ],
+      "qaScenarios": []
+    },
+    {
+      "sku": "IK-ME-03",
+      "category": "medicines",
+      "brand": "ikseer-pharma",
+      "productClass": "medicine",
+      "name": {
+        "ar": "شراب باراسيتامول للأطفال",
+        "en": "Paracetamol syrup for children"
+      },
+      "subtitle": {
+        "ar": "باراسيتامول 120 ملغ/5 مل | 100 مل",
+        "en": "Paracetamol 120 mg/5 mL | 100 mL"
+      },
+      "regularPriceSar": 12,
+      "status": "sale",
+      "quantity": 35,
+      "media": {
+        "frontKey": "products/IK-ME-03/front.webp",
+        "backKey": "products/IK-ME-03/back.webp",
+        "packaging": "bottle",
+        "alt": {
+          "ar": "زجاجة شراب باراسيتامول للأطفال",
+          "en": "Paracetamol syrup for children bottle"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "100 مل",
+          "en": "100 mL"
+        },
+        "labelFact": {
+          "ar": "باراسيتامول 120 ملغ/5 مل",
+          "en": "Paracetamol 120 mg/5 mL"
+        }
+      },
+      "tags": [
+        "medicine"
+      ],
+      "qaScenarios": []
+    },
+    {
+      "sku": "IK-ME-04",
+      "category": "medicines",
+      "brand": "ikseer-pharma",
+      "productClass": "medicine",
+      "name": {
+        "ar": "سيتريزين 10 ملغ للحساسية",
+        "en": "Cetirizine 10 mg allergy relief"
+      },
+      "subtitle": {
+        "ar": "سيتريزين 10 ملغ | 20 قرص",
+        "en": "Cetirizine 10 mg | 20 tablets"
+      },
+      "regularPriceSar": 18,
+      "status": "sale",
+      "quantity": 30,
+      "media": {
+        "frontKey": "products/IK-ME-04/front.webp",
+        "backKey": "products/IK-ME-04/back.webp",
+        "packaging": "box",
+        "alt": {
+          "ar": "علبة سيتريزين 10 ملغ للحساسية",
+          "en": "Cetirizine 10 mg allergy relief box"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "20 قرص",
+          "en": "20 tablets"
+        },
+        "labelFact": {
+          "ar": "سيتريزين 10 ملغ",
+          "en": "Cetirizine 10 mg"
+        }
+      },
+      "tags": [
+        "medicine"
+      ],
+      "qaScenarios": []
+    },
+    {
+      "sku": "IK-ME-05",
+      "category": "medicines",
+      "brand": "ikseer-pharma",
+      "productClass": "medicine",
+      "name": {
+        "ar": "لوراتادين 10 ملغ",
+        "en": "Loratadine 10 mg"
+      },
+      "subtitle": {
+        "ar": "لوراتادين 10 ملغ | 10 أقراص",
+        "en": "Loratadine 10 mg | 10 tablets"
+      },
+      "regularPriceSar": 15,
+      "status": "out",
+      "quantity": 0,
+      "media": {
+        "frontKey": "products/IK-ME-05/front.webp",
+        "backKey": "products/IK-ME-05/back.webp",
+        "packaging": "box",
+        "alt": {
+          "ar": "علبة لوراتادين 10 ملغ",
+          "en": "Loratadine 10 mg box"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "10 أقراص",
+          "en": "10 tablets"
+        },
+        "labelFact": {
+          "ar": "لوراتادين 10 ملغ",
+          "en": "Loratadine 10 mg"
+        }
+      },
+      "tags": [
+        "medicine"
+      ],
+      "qaScenarios": [
+        "medicine-out-of-stock"
+      ]
+    },
+    {
+      "sku": "IK-ME-06",
+      "category": "medicines",
+      "brand": "ikseer-pharma",
+      "productClass": "medicine",
+      "name": {
+        "ar": "أقراص مضادة للحموضة للمضغ",
+        "en": "Chewable antacid tablets"
+      },
+      "subtitle": {
+        "ar": "كربونات الكالسيوم 500 ملغ | 40 قرص",
+        "en": "Calcium carbonate 500 mg | 40 tablets"
+      },
+      "regularPriceSar": 16,
+      "status": "sale",
+      "quantity": 25,
+      "media": {
+        "frontKey": "products/IK-ME-06/front.webp",
+        "backKey": "products/IK-ME-06/back.webp",
+        "packaging": "box",
+        "alt": {
+          "ar": "علبة أقراص مضادة للحموضة للمضغ",
+          "en": "Chewable antacid tablets box"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "40 قرص",
+          "en": "40 tablets"
+        },
+        "labelFact": {
+          "ar": "كربونات الكالسيوم 500 ملغ",
+          "en": "Calcium carbonate 500 mg"
+        }
+      },
+      "tags": [
+        "medicine"
+      ],
+      "qaScenarios": []
+    },
+    {
+      "sku": "IK-ME-07",
+      "category": "medicines",
+      "brand": "ikseer-pharma",
+      "productClass": "medicine",
+      "name": {
+        "ar": "أملاح الإرواء الفموية",
+        "en": "Oral rehydration salts"
+      },
+      "subtitle": {
+        "ar": "أملاح إرواء | 10 أكياس",
+        "en": "Rehydration salts | 10 sachets"
+      },
+      "regularPriceSar": 11,
+      "status": "sale",
+      "quantity": 50,
+      "media": {
+        "frontKey": "products/IK-ME-07/front.webp",
+        "backKey": "products/IK-ME-07/back.webp",
+        "packaging": "pouch",
+        "alt": {
+          "ar": "كيس أملاح الإرواء الفموية",
+          "en": "Oral rehydration salts pouch"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "10 أكياس",
+          "en": "10 sachets"
+        },
+        "labelFact": {
+          "ar": "أملاح إرواء فموية",
+          "en": "Oral rehydration salts"
+        }
+      },
+      "tags": [
+        "medicine"
+      ],
+      "qaScenarios": []
+    },
+    {
+      "sku": "IK-ME-08",
+      "category": "medicines",
+      "brand": "ikseer-pharma",
+      "productClass": "medicine",
+      "name": {
+        "ar": "بخاخ أنف ملحي",
+        "en": "Saline nasal spray"
+      },
+      "subtitle": {
+        "ar": "كلوريد الصوديوم 0.9% | 30 مل",
+        "en": "Sodium chloride 0.9% | 30 mL"
+      },
+      "regularPriceSar": 17,
+      "status": "sale",
+      "quantity": 30,
+      "media": {
+        "frontKey": "products/IK-ME-08/front.webp",
+        "backKey": "products/IK-ME-08/back.webp",
+        "packaging": "spray",
+        "alt": {
+          "ar": "بخاخ بخاخ أنف ملحي",
+          "en": "Saline nasal spray spray bottle"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "30 مل",
+          "en": "30 mL"
+        },
+        "labelFact": {
+          "ar": "كلوريد الصوديوم 0.9%",
+          "en": "Sodium chloride 0.9%"
+        }
+      },
+      "tags": [
+        "medicine"
+      ],
+      "qaScenarios": []
+    },
+    {
+      "sku": "IK-ME-09",
+      "category": "medicines",
+      "brand": "ikseer-pharma",
+      "productClass": "medicine",
+      "name": {
+        "ar": "أقراص استحلاب للحلق بالعسل والليمون",
+        "en": "Honey and lemon throat lozenges"
+      },
+      "subtitle": {
+        "ar": "أقراص استحلاب | 24 قرص",
+        "en": "Throat lozenges | 24 lozenges"
+      },
+      "regularPriceSar": 13,
+      "status": "sale",
+      "quantity": 45,
+      "media": {
+        "frontKey": "products/IK-ME-09/front.webp",
+        "backKey": "products/IK-ME-09/back.webp",
+        "packaging": "box",
+        "alt": {
+          "ar": "علبة أقراص استحلاب للحلق بالعسل والليمون",
+          "en": "Honey and lemon throat lozenges box"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "24 قرص",
+          "en": "24 lozenges"
+        },
+        "labelFact": {
+          "ar": "عسل وليمون",
+          "en": "Honey and lemon"
+        }
+      },
+      "tags": [
+        "medicine"
+      ],
+      "qaScenarios": []
+    },
+    {
+      "sku": "IK-ME-10",
+      "category": "medicines",
+      "brand": "ikseer-pharma",
+      "productClass": "medicine",
+      "name": {
+        "ar": "كريم كلوتريمازول 1%",
+        "en": "Clotrimazole 1% cream"
+      },
+      "subtitle": {
+        "ar": "كلوتريمازول 1% | 20 غ",
+        "en": "Clotrimazole 1% | 20 g"
+      },
+      "regularPriceSar": 19,
+      "status": "sale",
+      "quantity": 20,
+      "media": {
+        "frontKey": "products/IK-ME-10/front.webp",
+        "backKey": "products/IK-ME-10/back.webp",
+        "packaging": "tube",
+        "alt": {
+          "ar": "أنبوب كريم كلوتريمازول 1%",
+          "en": "Clotrimazole 1% cream tube"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "20 غ",
+          "en": "20 g"
+        },
+        "labelFact": {
+          "ar": "كلوتريمازول 1%",
+          "en": "Clotrimazole 1%"
+        }
+      },
+      "tags": [
+        "medicine"
+      ],
+      "qaScenarios": []
+    },
+    {
+      "sku": "IK-ME-11",
+      "category": "medicines",
+      "brand": "ikseer-pharma",
+      "productClass": "medicine",
+      "name": {
+        "ar": "كريم هيدروكورتيزون 1%",
+        "en": "Hydrocortisone 1% cream"
+      },
+      "subtitle": {
+        "ar": "هيدروكورتيزون 1% | 15 غ",
+        "en": "Hydrocortisone 1% | 15 g"
+      },
+      "regularPriceSar": 21,
+      "status": "sale",
+      "quantity": 18,
+      "media": {
+        "frontKey": "products/IK-ME-11/front.webp",
+        "backKey": "products/IK-ME-11/back.webp",
+        "packaging": "tube",
+        "alt": {
+          "ar": "أنبوب كريم هيدروكورتيزون 1%",
+          "en": "Hydrocortisone 1% cream tube"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "15 غ",
+          "en": "15 g"
+        },
+        "labelFact": {
+          "ar": "هيدروكورتيزون 1%",
+          "en": "Hydrocortisone 1%"
+        }
+      },
+      "tags": [
+        "medicine"
+      ],
+      "qaScenarios": []
+    },
+    {
+      "sku": "IK-ME-12",
+      "category": "medicines",
+      "brand": "ikseer-pharma",
+      "productClass": "medicine",
+      "name": {
+        "ar": "شراب السعال الجاف",
+        "en": "Dry cough syrup"
+      },
+      "subtitle": {
+        "ar": "ديكستروميثورفان 15 ملغ/5 مل | 100 مل",
+        "en": "Dextromethorphan 15 mg/5 mL | 100 mL"
+      },
+      "regularPriceSar": 22,
+      "status": "sale",
+      "quantity": 22,
+      "media": {
+        "frontKey": "products/IK-ME-12/front.webp",
+        "backKey": "products/IK-ME-12/back.webp",
+        "packaging": "bottle",
+        "alt": {
+          "ar": "زجاجة شراب السعال الجاف",
+          "en": "Dry cough syrup bottle"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "100 مل",
+          "en": "100 mL"
+        },
+        "labelFact": {
+          "ar": "ديكستروميثورفان 15 ملغ/5 مل",
+          "en": "Dextromethorphan 15 mg/5 mL"
+        }
+      },
+      "tags": [
+        "medicine"
+      ],
+      "qaScenarios": []
+    },
+    {
+      "sku": "IK-ME-13",
+      "category": "medicines",
+      "brand": "ikseer-pharma",
+      "productClass": "supplement",
+      "name": {
+        "ar": "قطرات البروبيوتيك",
+        "en": "Probiotic drops"
+      },
+      "subtitle": {
+        "ar": "بروبيوتيك | 10 مل",
+        "en": "Probiotic | 10 mL"
+      },
+      "regularPriceSar": 89,
+      "salePriceSar": 75,
+      "status": "sale",
+      "quantity": 16,
+      "media": {
+        "frontKey": "products/IK-ME-13/front.webp",
+        "backKey": "products/IK-ME-13/back.webp",
+        "packaging": "dropper",
+        "alt": {
+          "ar": "زجاجة بقطّارة قطرات البروبيوتيك",
+          "en": "Probiotic drops dropper bottle"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "10 مل",
+          "en": "10 mL"
+        },
+        "labelFact": {
+          "ar": "بروبيوتيك",
+          "en": "Probiotic"
+        }
+      },
+      "tags": [
+        "cold"
+      ],
+      "qaScenarios": [
+        "cold-chain-with-deal"
+      ]
+    },
+    {
+      "sku": "IK-ME-14",
+      "category": "medicines",
+      "brand": "ikseer-pharma",
+      "productClass": "rx",
+      "name": {
+        "ar": "أموكسيسيلين 500 ملغ",
+        "en": "Amoxicillin 500 mg"
+      },
+      "subtitle": {
+        "ar": "أموكسيسيلين 500 ملغ | 20 كبسولة",
+        "en": "Amoxicillin 500 mg | 20 capsules"
+      },
+      "regularPriceSar": 28,
+      "status": "sale",
+      "quantity": 20,
+      "media": {
+        "frontKey": "products/IK-ME-14/front.webp",
+        "backKey": "products/IK-ME-14/back.webp",
+        "packaging": "box",
+        "alt": {
+          "ar": "علبة أموكسيسيلين 500 ملغ",
+          "en": "Amoxicillin 500 mg box"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "20 كبسولة",
+          "en": "20 capsules"
+        },
+        "labelFact": {
+          "ar": "أموكسيسيلين 500 ملغ",
+          "en": "Amoxicillin 500 mg"
+        }
+      },
+      "tags": [
+        "rx"
+      ],
+      "qaScenarios": [
+        "rx-inquiry"
+      ]
+    },
+    {
+      "sku": "IK-ME-15",
+      "category": "medicines",
+      "brand": "ikseer-pharma",
+      "productClass": "rx",
+      "name": {
+        "ar": "أوميبرازول 20 ملغ",
+        "en": "Omeprazole 20 mg"
+      },
+      "subtitle": {
+        "ar": "أوميبرازول 20 ملغ | 14 كبسولة",
+        "en": "Omeprazole 20 mg | 14 capsules"
+      },
+      "regularPriceSar": 32,
+      "status": "sale",
+      "quantity": 20,
+      "media": {
+        "frontKey": "products/IK-ME-15/front.webp",
+        "backKey": "products/IK-ME-15/back.webp",
+        "packaging": "box",
+        "alt": {
+          "ar": "علبة أوميبرازول 20 ملغ",
+          "en": "Omeprazole 20 mg box"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "14 كبسولة",
+          "en": "14 capsules"
+        },
+        "labelFact": {
+          "ar": "أوميبرازول 20 ملغ",
+          "en": "Omeprazole 20 mg"
+        }
+      },
+      "tags": [
+        "rx"
+      ],
+      "qaScenarios": [
+        "rx-inquiry"
+      ]
+    },
+    {
+      "sku": "IK-ME-16",
+      "category": "medicines",
+      "brand": "ikseer-pharma",
+      "productClass": "rx",
+      "name": {
+        "ar": "أقلام إنسولين جلارجين",
+        "en": "Insulin glargine pens"
+      },
+      "subtitle": {
+        "ar": "جلارجين 100 وحدة/مل | 5 أقلام",
+        "en": "Glargine 100 units/mL | 5 pens"
+      },
+      "regularPriceSar": 165,
+      "status": "sale",
+      "quantity": 10,
+      "media": {
+        "frontKey": "products/IK-ME-16/front.webp",
+        "backKey": "products/IK-ME-16/back.webp",
+        "packaging": "box",
+        "alt": {
+          "ar": "علبة أقلام إنسولين جلارجين",
+          "en": "Insulin glargine pens box"
+        }
+      },
+      "facts": {
+        "packSize": {
+          "ar": "5 أقلام × 3 مل",
+          "en": "5 pens × 3 mL"
+        },
+        "labelFact": {
+          "ar": "إنسولين جلارجين 100 وحدة/مل",
+          "en": "Insulin glargine 100 units/mL"
+        }
+      },
+      "tags": [
+        "rx",
+        "cold"
+      ],
+      "qaScenarios": [
+        "rx-inquiry",
+        "rx-cold-chain"
+      ]
+    }
+  ],
+  "tags": {
+    "medicine": {
+      "ar": "دواء",
+      "en": "medicine",
+      "note": "Theme medicine tag: no deal devices."
+    },
+    "rx": {
+      "ar": "وصفة طبية",
+      "en": "rx",
+      "note": "Theme prescription tag: needs ik_rx_enabled for the lock."
+    },
+    "cold": {
+      "ar": "مبرد",
+      "en": "cold chain",
+      "note": "Theme cold-chain badge. Only for products really shipped cold."
+    }
+  }
+}
