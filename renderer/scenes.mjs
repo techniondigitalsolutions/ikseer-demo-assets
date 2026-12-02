@@ -880,11 +880,12 @@ function pack(drawing, item, center, bottom, scale = 1, secondary = false) {
     translated(models[geometry.kind](drawing, product, style, geometry, variant), x, y, scale);
 }
 
-function productScene(drawing, asset) {
+function productScene(drawing, asset, { transparent = false } = {}) {
   drawing.productCard = true;
   const { media, productClass } = asset.product;
   const companion = productClass === 'medicine' && ['tube', 'pouch', 'spray'].includes(media.packaging);
-  return rect(0, 0, 1200, 1200, '#ffffff') +
+  const backdrop = transparent ? '' : rect(0, 0, 1200, 1200, '#ffffff');
+  return backdrop +
     group(pack(drawing, asset, 600, 850, 1, companion), { 'data-product-frame': '' });
 }
 
@@ -920,10 +921,10 @@ function brandScene(drawing, { brand }) {
     line(279, 444, 321, 444, colors.mid, 2.8);
 }
 
-export function renderScene(asset) {
+export function renderScene(asset, options) {
   const drawing = new Drawing();
   const paint = { product: productScene, category: categoryScene, brand: brandScene }[asset.kind];
-  const body = paint(drawing, asset);
+  const body = paint(drawing, asset, options);
   return drawing.svg(asset.width, asset.height, body);
 }
 

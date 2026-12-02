@@ -2,6 +2,7 @@
  * Render the full catalog: node render.mjs
  * Check the delivered set without opening Chrome: node render.mjs --verify
  * Render specific images for review: node render.mjs --only IK-SK-02,medicines
+ * Render transparent product PNGs into banners/src/cut: node render.mjs --transparent IK-SK-02,IK-SK-03
  * Set IKSEER_BROWSER to the executable path to select a different Chrome/Edge.
  * Requires Node.js 24+, a Chromium browser, and Python with Pillow. No npm dependencies.
  * Set IKSEER_PYTHON to select a Python executable for the PNG optimizer.
@@ -139,12 +140,14 @@ function pngChunks(bytes) {
   return chunks;
 }
 
-function checkPng(asset, bytes) {
+function checkPng(asset, bytes, transparent = false) {
   const chunks = pngChunks(bytes);
   const header = chunks.get('IHDR');
+  const colorType = transparent ? 6 : 3;
   if (header?.readUInt32BE(0) !== asset.width || header.readUInt32BE(4) !== asset.height ||
-      header[9] !== 3 || !chunks.has('PLTE') || !chunks.has('sRGB') || !chunks.has('IDAT')) {
-    throw new Error('Unexpected indexed PNG properties for ' + asset.path);
+      header[9] !== colorType || !chunks.has('IDAT') ||
+      (!transparent && (!chunks.has('PLTE') || !chunks.has('sRGB')))) {
+    throw new Error('Unexpected PNG properties for ' + asset.path);
   }
 }
 
@@ -166,7 +169,7 @@ async function verify() {
   console.log('Verified ' + assets.length + ' unique indexed sRGB PNGs (' + bytes + ' bytes).');
 }
 
-async function render(selected, full) {
+async function render(selected, full, transparent = false) {
   const browser = browserExecutable();
   const scratch = await mkdtemp(join(root, '.ikseer-render-'));
   const { child, send } = startBrowser(browser, scratch);
@@ -183,6 +186,9 @@ async function render(selected, full) {
     const { targetId } = await send('Target.createTarget', { url: 'about:blank' });
     const { sessionId } = await send('Target.attachToTarget', { targetId, flatten: true });
     const page = (method, params) => send(method, params, sessionId);
+    if (transparent) {
+      await page('Emulation.setDefaultBackgroundColorOverride', { color: { r: 0, g: 0, b: 0, a: 0 } });
+    }
     const fonts = await Promise.all([
       [400, 'Regular'], [700, 'Bold'], [800, 'ExtraBold'],
     ].map(async ([weight, name]) => {
@@ -208,7 +214,7 @@ async function render(selected, full) {
         viewport = size;
       }
       const settlement = await page('Runtime.evaluate', {
-        expression: '(' + settleType.toString() + ')(' + JSON.stringify(renderScene(asset)) + ')',
+        expression: '(' + settleType.toString() + ')(' + JSON.stringify(renderScene(asset, { transparent })) + ')',
         awaitPromise: true, returnByValue: true,
       });
       const layout = settlement.result.value;
@@ -232,25 +238,28 @@ async function render(selected, full) {
       console.log('Centered product silhouettes: ' + fills.length + ', ' +
         percent(Math.min(...fills)) + '–' + percent(Math.max(...fills)) + ' frame fill.');
     }
-    try {
-      await execute(process.env.IKSEER_PYTHON ?? 'python',
-        ['-B', join(root, 'renderer/optimize.py'), raw, optimized], {
-          cwd: root, windowsHide: true, env: { ...process.env, TEMP: scratch, TMP: scratch },
-        });
-    } catch (error) {
-      throw new Error('PNG optimizer needs Python with Pillow. ' + (error.stderr?.trim() || error.message));
+    if (!transparent) {
+      try {
+        await execute(process.env.IKSEER_PYTHON ?? 'python',
+          ['-B', join(root, 'renderer/optimize.py'), raw, optimized], {
+            cwd: root, windowsHide: true, env: { ...process.env, TEMP: scratch, TMP: scratch },
+          });
+      } catch (error) {
+        throw new Error('PNG optimizer needs Python with Pillow. ' + (error.stderr?.trim() || error.message));
+      }
     }
+    const output = transparent ? raw : optimized;
     let total = 0;
     for (const [index, asset] of selected.entries()) {
-      const bytes = await readFile(join(optimized, index + '.png'));
-      checkPng(asset, bytes);
+      const bytes = await readFile(join(output, index + '.png'));
+      checkPng(asset, bytes, transparent);
       total += bytes.length;
     }
     if (full && total >= imageBudget) throw new Error('Indexed PNG set exceeds 20 MB: ' + total + ' bytes.');
-    console.log('Indexed PNG output: ' + total + ' bytes.');
+    console.log((transparent ? 'Transparent' : 'Indexed') + ' PNG output: ' + total + ' bytes.');
     for (const [index, asset] of selected.entries()) {
       await prepareDirectory(asset.path);
-      await rename(join(optimized, index + '.png'), await localPath(asset.path));
+      await rename(join(output, index + '.png'), await localPath(asset.path));
     }
     if (full) {
       await writeFile(await localPath('manifest.json'), manifestText);
@@ -274,11 +283,15 @@ if (args.length === 1 && args[0] === '--verify') {
   await verify();
 } else if (!args.length) {
   await render(assets, true);
-} else if (args[0] === '--only' && args.length === 2) {
+} else if (['--only', '--transparent'].includes(args[0]) && args.length === 2) {
+  const transparent = args[0] === '--transparent';
   const keys = new Set(args[1].split(',').filter(Boolean));
-  const selected = assets.filter(asset => keys.delete(asset.key));
+  const selected = assets.filter(asset => (!transparent || asset.kind === 'product') && keys.delete(asset.key));
   if (keys.size || !selected.length) throw new Error('Unknown image keys: ' + [...keys].join(', '));
-  await render(selected, false);
+  const targets = transparent
+    ? selected.map(asset => ({ ...asset, path: 'banners/src/cut/' + asset.key + '.png' }))
+    : selected;
+  await render(targets, false, transparent);
 } else {
-  throw new Error('Usage: node render.mjs [--verify | --only A,B]');
+  throw new Error('Usage: node render.mjs [--verify | --only A,B | --transparent SKU,SKU]');
 }
